@@ -20,3 +20,10 @@ ___
 - **GitHub Username:** Abhinaykaitha
 - **GitHub Link:** [https://github.com/Abhinaykaitha](https://github.com/Abhinaykaitha)
 - **Strengths and Interest:** I would like to develop web applications. My strengths are JAVA, JavaScript HTML and CSS. I would like to develop the skills and project-based experience which are useful for my career growth. 
+
+## Anuraag Naidu Sanakkayala
+__
+
+- **GitHub Username:** Anuraag43
+- **GitHub Link:** [https://github.com/Anuraag43](https://github.com/Anuraag43)
+- **Strengths and Interest:** I am interested in programming with Java and Python. I worked on databases and have a good idea on SQL and HQL. 
