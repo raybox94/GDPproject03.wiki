@@ -27,3 +27,10 @@ ___
 - **GitHub Username:** Anuraag43
 - **GitHub Link:** [https://github.com/Anuraag43](https://github.com/Anuraag43)
 - **Strengths and Interest:** I am interested in programming with Java and Python. I worked on databases and have a good idea on SQL and HQL. 
+
+## Ankit Prakash
+___
+
+- **GitHub Username:** AnkitPrakash687
+- **GitHub Link:** [https://github.com/AnkitPrakash687](https://github.com/AnkitPrakash687)
+- **Strengths and Interest:** My strength is Programming(NodeJS, HTML, CSS, javascript, JAVA, SQL, MongoDB). In the past have worked as a Mainframe developer and JAVA web developer(JSP, servlet, Oracle SQL) for 4years. Presently, I'm working as a full stack developer(javascript, nodeJS, vueJS, AdnonisJS, Bootstrap) in the CITE. The current project which I'm working on is to migrate the present Northwest ATS(Attendance Tracking System) system from Ruby on Rails, Python to AdonisJS(a nodeJS framework), VueJS, MySQL, mongoDB. In the future, I would like to work as a Full Stack developer. 
