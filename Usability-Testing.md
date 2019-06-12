@@ -9,3 +9,7 @@
 2. Failure could be more than a student receiving the same codeword.
 
 ### What are the roles?
+1. Client
+2. Developers(Team Member)
+3. Project Manager/Mentor
+4. Tester(Team Member)
