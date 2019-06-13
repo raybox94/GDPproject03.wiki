@@ -18,6 +18,7 @@
 4. The good framework would define the success of the project.
 5. Proper seeding of data.
 6. It should be a good responsive design and should work on any mobile.
+7. Allowing the user to enter bad data could be a possible failure.
 
 ### 3) What are the roles?
 1. Instructor - Able to create courses and codeword set
