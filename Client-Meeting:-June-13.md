@@ -8,10 +8,14 @@ End Time: 12:47 PM
 ## Participants:  
 Client -   Dr.Charles Hoot  
 ## Team   
-Rahul Reddy Dayam  
-Abhinay Reddy Kaitha 
+Rahul Reddy Dayam
+
+Abhinay Reddy Kaitha
+ 
 Ankith Prakash
+
 Rayaan Ahmed
+
 Anuraag Naidu Sanakkayala  
   
 ## Agenda:  
