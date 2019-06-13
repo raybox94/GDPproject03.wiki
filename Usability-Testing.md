@@ -5,6 +5,11 @@
 2. Is there an acknowledgment for an instructor when a student uses a code?
 3. While creating the course are all the students added to the course from the excel file?
 4. Does different student get different codeword? 
+##### Security
+1. Security is often determined by the framework we are using.
+2. Password being a dictionary word will be a bad example.
+3. To provide more security password and codeword should be encrypted and stored.
+4. Admin won't be able to see the codeword of the student.
 
 ### What would you define as a success for each task? a fail?
 1. Properly assigning codeword for each student without any ambiguity would be a possible success for the task.
@@ -13,4 +18,4 @@
 ### What are the roles?
 1. Instructor - Able to create courses and codeword set
 2. Student - Able to view the codeword
-3. Admin - Delete account, instructor, request permission to be a Instructor 
+3. Admin - Delete account, instructor, request permission to be an Instructor 
