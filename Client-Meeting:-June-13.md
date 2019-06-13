@@ -27,9 +27,9 @@ Clearing out ambiguities on requirements and problem statements from prototypes.
 
 ## Answers Provided:  
 1. Teachers write their own words. Point out potential problems with the words given. Not even close enough words accepted.   
-2. Teachers should be able to upload a file. Random word generation is optional in case of very large number of code-words required.  
-3. They should be able to clean up. They should be able to remove instructors.  They should be able to delete students. Promote somebody to be admin, student, etc.
-Test cases are MUST. Test cases that correspond to use-cases.
+2. Teachers should be able to upload a file. Random word generation is optional in case of a huge number of code-words required.  
+3. They should be able to clean up. They should be able to remove instructors.  They should be able to delete students. Promote somebody to be admin, student, etc.  
+4. Test cases are a MUST. Test cases that correspond to use-cases.
 
 ## Action Item:
 Usability testing to be done, Part of the project working by end of GDP I.
