@@ -10,6 +10,7 @@
 2. Password being a dictionary word will be a bad example.
 3. To provide more security password and codeword should be encrypted and stored.
 4. Admin won't be able to see the codeword of the student.
+5. Email verification could be good while creating an account.
 
 ### 2) What would you define as a success for each task? a fail?
 1. Properly assigning codeword for each student without any ambiguity would be a possible success for the task.
