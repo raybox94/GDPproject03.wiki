@@ -11,7 +11,6 @@
 2. Failure could be more than a student receiving the same codeword.
 3. Success could be getting an acknowledgment when an individual student gets a codeword.
 ### What are the roles?
-1. Client
-2. Developers(Team Member)
-3. Project Manager/Mentor
-4. Tester(Team Member)
+1. Instructor - Able to create courses and codeword set
+2. Student - Able to view the codeword
+3. Admin - Delete account, instructor, request permission to be a Instructor 
