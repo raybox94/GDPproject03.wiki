@@ -1,20 +1,18 @@
+# Client Meeting: June 13
+
+## Meeting Minutes of Client Meeting
 Date: 06/13/2019  
 Start Time: 12:40 PM  
 End Time: 12:47 PM
 
-#                Meeting Minutes of Client Meeting
-___
-
-
 ## Participants:  
-Client -   
-Dr.Charles Hoot  
-## Team -   
+Client -   Dr.Charles Hoot  
+## Team   
 Rahul Reddy Dayam  
-Abhinay Reddy Kaitha.  
-Ankith Prakash.  
-Rayaan Ahmed.  
-Anuraag Naidu Sanakkayala.  
+Abhinay Reddy Kaitha 
+Ankith Prakash
+Rayaan Ahmed
+Anuraag Naidu Sanakkayala  
   
 ## Agenda:  
 Clearing out ambiguities on requirements and problem statements from prototypes.  
@@ -33,9 +31,3 @@ Clearing out ambiguities on requirements and problem statements from prototypes.
 
 ## Action Item:
 Usability testing to be done, Part of the project working by end of GDP I.
-
-
-
-
-
-
