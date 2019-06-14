@@ -4,12 +4,16 @@
 1. **Instructor**  
 - Able to create courses and codeword set.
 - Able to add or remove student one by one.
+- Able to add students at a later point of time.
+- Has a sufficient number of code words if more students are expected later.
 2. **Student** 
 - Able to view the codeword for a particular course.
 - Able to view all the courses registered.
+- When logging for the second time, Student should be able to see the codeword directly without clicking the button. 
 3. **Admin** 
 - Can remove the instructor.
 - Able to add instructor or change a student account to the instructor. 
+- Able to add other admin.
 
 ### 2) What are the tasks that need to be tested?  What is the role (or roles) that are associated with each task?
 
@@ -31,6 +35,7 @@
 |   14   |Add an instructor                                |Admin                     |
 |   15   |Remove an instructor                             |Admin                     |
 |   16   |Change student account to Instructor             |Admin                     |
+|   17   |Add other admin accounts                         |Admin                     |
 
 ##### Security
 1. Security is often determined by the framework we are using.
