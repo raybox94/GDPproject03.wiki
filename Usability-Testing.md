@@ -17,7 +17,7 @@
 4. Admin won't be able to see the codeword of the student.
 5. Email verification could be good while creating an account.
 
-### 2) What would you define as a success or a failure for each task?
+### 3) What would you define as a success or a failure for each task?
 1. Properly assigning codeword for each student without any ambiguity would be a possible success for the task.
 2. Failure could be more than a student receiving the same codeword.
 3. Success could be getting an acknowledgment when an individual student gets a codeword.
