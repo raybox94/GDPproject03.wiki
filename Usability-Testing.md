@@ -40,10 +40,20 @@
 5. Email verification could be good while creating an account.
 
 ### 3) What would you define as a success or a failure for each task?
+##### Success
 1. Properly assigning codeword for each student without any ambiguity would be a possible success for the task.
-2. Failure could be more than a student receiving the same codeword.
-3. Success could be getting an acknowledgment when an individual student gets a codeword.
-4. The good framework would define the success of the project.
-5. Proper seeding of data.
-6. It should be a good responsive design and should work on any mobile.
-7. Allowing the user to enter bad data could be a possible failure.
+2. Success could be getting an acknowledgment when an individual student view codeword.
+3. The good framework would define the success of the project.
+4. Proper seeding of data.
+5. It should be a good responsive design and should work on any mobile.
+6. A student is able to register in courses with just a click of a button.
+7. Instructor providing duration for courses if not provided it should have defaulted to 4 months.
+8. The instructor is able to add his own codeword set into a course with a click of a button.
+
+##### Failure
+1. Failure could be more than a student receiving the same codeword.
+2. Allowing the user to enter bad data could be a possible failure.
+3. Failure could be instructor and admin will be able to see students codeword.
+4. The instructor is not able to add or remove a student from a particular course.
+5. Admin is not able to add or remove an instructor.
+6. A student is not able to see the codeword for a particular course.
