@@ -1,9 +1,15 @@
 # Usability Testing
 
 ### 1) What are the identified roles in the system? 
-1. Instructor - Able to create courses and codeword set
-2. Student - Able to view the codeword
-3. Admin - Delete account, instructor, request permission to be an Instructor 
+1. **Instructor**  
+- Able to create courses and codeword set.
+- Able to add or remove student one by one.
+2. **Student** 
+- Able to view the codeword for a particular course.
+- Able to view all the courses registered.
+3. **Admin** 
+- Can remove the instructor.
+- Able to add instructor or change a student account to the instructor. 
 
 ### 2) What are the tasks that need to be tested?  What is the role (or roles) that are associated with each task?
 1. Is Random code being generated uniquely for students of a course?
