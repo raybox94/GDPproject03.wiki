@@ -41,7 +41,12 @@ Functional requirements define the functions of the system or its components whe
 |6.7     |The system SHALL allow the instructor to view all the courses created|           |        |
 |6.8     |The system SHALL allow the instructor to delete a particular course| |   |
 |6.9     |The system SHALL allow the instructor to modify the course duration|    |   |
-|6.10     |The system SHALL allow the instructor to update the start and end survay| |  |
-|6.11    |The 
+|6.10    |The system SHALL allow the instructor to update the start and end survey| |  |
+|6.11    |The system SHALL display the number of students who have already revealed the codeword in a particular course| | |
+|6.12    |The system SHALL allow the instructor to view the students in a particular course| | |
+|6.13    |The system SHALL allow the instructor to add/delete/update the student in a particular course| | |
+|6.14    |The system SHALL allow the instructor to upload a codeword set through an Excel sheet | | |
+|6.15    |The system SHALL allow the instructor to view a particular codeword set | | |
+|6.16    |The system SHALL allow the instructor to add/delete/update a particular codeword in the codeword set| | |
 
 
