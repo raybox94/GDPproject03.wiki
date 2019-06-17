@@ -6,17 +6,14 @@ Start Time: 12:40 PM
 End Time: 12:47 PM
 
 ## Participants:  
-Client -   Dr.Charles Hoot  
+### Client  
+Dr.Charles Hoot  
 ## Team   
-Rahul Reddy Dayam
-
-Abhinay Reddy Kaitha
- 
-Ankith Prakash
-
-Rayaan Ahmed
-
-Anuraag Naidu Sanakkayala  
+Rahul Reddy Dayam  
+Abhinay Reddy Kaitha  
+Ankith Prakash  
+Rayaan Ahmed  
+Anuraag Naidu Sanakkayala     
   
 ## Agenda:  
 Clearing out ambiguities on requirements and problem statements from prototypes.  
