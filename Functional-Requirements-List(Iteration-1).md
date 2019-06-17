@@ -33,14 +33,15 @@ Functional requirements define the functions of the system or its components whe
 |5.4     |The system SHALL allow admin to add/delete/update any codeword set| | |
 |**6.**|**Instructor functional requirement**|  |  |
 |6.1     |The system SHALL allow the instructor to create a course|  |  |
-|6.1     |The system SHALL default the course duration to 4 months from the current date|  |  |
-|6.2     |The system SHALL allow the instructor to provide course name while creating the course|  |  |
-|6.3     |The system SHALL allow the instructor to change the course duration while creating the course|   |   |
-|6.4     |The system SHALL allow the instructor to provide a list of students through excel file|    |      |
-|6.5     |The system SHALL allow the instructor to select a code word set|     |                 |
-|6.6     |The system SHALL allow the instructor to view all the courses created|           |        |
-|6.7     |The system SHALL allow the instructor to delete a particular course| |   |
-|6.8     |The system SHALL allow the instructor to modify the course duration|    |   |
-|6.9     |The system SHALL allow the instructor to update the start and end survay| |  |
+|6.2     |The system SHALL default the course duration to 4 months from the current date|  |  |
+|6.3     |The system SHALL allow the instructor to provide course name while creating the course|  |  |
+|6.4     |The system SHALL allow the instructor to change the course duration while creating the course|   |   |
+|6.5     |The system SHALL allow the instructor to provide a list of students through excel file|    |      |
+|6.6     |The system SHALL allow the instructor to select a code word set|     |                 |
+|6.7     |The system SHALL allow the instructor to view all the courses created|           |        |
+|6.8     |The system SHALL allow the instructor to delete a particular course| |   |
+|6.9     |The system SHALL allow the instructor to modify the course duration|    |   |
+|6.10     |The system SHALL allow the instructor to update the start and end survay| |  |
+|6.11    |The 
 
 
