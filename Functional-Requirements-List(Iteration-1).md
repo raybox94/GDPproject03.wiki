@@ -9,6 +9,7 @@ Functional requirements define the functions of the system or its components whe
 |1.2     |The system SHALL validate the user's credentials| | |
 |1.3     |The system SHALL encrypt the user's password before storing it to the database| | |
 |1.4     |The system SHALL send a request to the Admin if they want to register as instructor| | |
+|1.5     |The system SHALL send a verification link to the email address provided by the user while registering| | |
 |2.      |**Login functional requirements**| | |
 |2.1     |The system SHALL allow the user(Student/Instructor/Admin) to login with credentials(Username,Password) |  | |
 |2.2     |The system SHALL hide the password with bullets(*) while the user is entering password| | |
