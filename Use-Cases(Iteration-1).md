@@ -83,13 +83,12 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/revealcodeword-student.PNG)
  
 ### ********Use Case 6********
-**Title**: Add course use case
-**Story**: This use case outlines how a user adds a course
-**Primary Actor**: Instructor
-**Level**: User goal
-**Scope**: System
-**Normal Sequence**:
-
+**Title**: Add course use case  
+**Story**: This use case outlines how a user adds a course  
+**Primary Actor**: Instructor  
+**Level**: User goal  
+**Scope**: System  
+**Normal Sequence**:  
 1. Instructor clicks the add course button on the home page.
 2. The system asks the instructor to fills the course name, course duration, select codeword set from the dropdown, select 
    the excel file with student list, the start survey URL(optional) and the end survey URL(optional).
@@ -99,6 +98,24 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 	b. If validation is successful, the system will insert the course data into the database and redirects the 
            instructor to the home page.
 5. Instructor clicks the cancel button to exit the ADD course form and get back to the home page.
+
+### ********Use Case 7********
+*** 
+**Title:** Removing Course Use Case   
+**Story:** This use case outlines how an instructor removes a course    
+**Primary Actor:** Instructor  
+**Level:** User goal    
+**Scope:** System    
+**Normal Sequence:**    
+1. Login to instructor home page(FR 2)
+2. The instructor should select a particular course(FR 6.1)
+2. The instructor should click on delete course button(FR 6.8)
+3. The instructor needs to reconfirm while deleting(FR 6.8)
+4. If confirmation is success particular course is removed and the Home page is displayed(FR 2.4)
+5. If confirmation is not success Home Page is displayed(FR 2.4)
+
+##### Use Case Login Diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/remove_course.PNG)
 
 ### ********Use Case 10********
 ***  
@@ -128,12 +145,12 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 **Scope:** System   
 **Normal Sequence:**   
 
-1. The instructor logins into his homepage.(FR 2.4)
-2. He selects a particular codeword set.(FR 6.15)
-3. Search for a particular codeword.(FR 6.16)
+1. The instructor logins into his homepage. (FR 2.4)
+2. He selects a particular codeword set. (FR 6.15)
+3. Search for a particular codeword. (FR 6.16)
 4. Click on the preferred update option. (FR 6.16)
-5. Modifying the codeword.(FR 6.16)
-5. Confirming to update  the codeword. (FR 6.16)
+5. Modifying the codeword. (FR 6.16)
+5. Confirming to update the codeword. (FR 6.16)
 6. Codeword successfully updated. 
 7. Redirecting to the same page. (FR 2.4)
 
