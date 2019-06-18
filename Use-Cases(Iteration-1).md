@@ -294,6 +294,18 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/remove_instructor_use_case.PNG)
 
 
+### ********Use Case 19********
+**Title**: Give permission to the instructor account request
+**Story**: This use case outlines how an admin can give permission to a user who wants to register as an instructor. 
+**Primary Actor**: Admin
+**Level**: User goal
+**Scope**: System
+**Normal Sequence**:
 
-
+1. The user logins to the home page.
+2. The user navigates to the request page.
+3. The user selects a particular request from the list.
+4. The user clicks the accept button or decline button:
+      a. If the user clicks on the accept button, the system will update the user role as an instructor in the database and redirects the user to the request page. 
+      b. If the user clicks on the decline button, the system will redirects the user to the request page and send the notification to the requestor.
 
