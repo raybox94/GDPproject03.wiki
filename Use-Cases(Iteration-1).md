@@ -205,7 +205,7 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 7. Redirect to Home page.
 
 ##### Update code word Use Case Diagram
-![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update_codeword_usecase.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/remove_instructor_use_case.PNG)
 
 
 
