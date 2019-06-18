@@ -136,7 +136,7 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ***
 **Title:** Add a student to a particular course Case  
 **Story:** This use case outlines how an instructor can add student a particular course   
-**Primary Actor:** Instructor 
+**Primary Actor:** Instructor  
 **Level:** User goal  
 **Scope:** System  
 **Normal Sequence:**
@@ -184,6 +184,23 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 	b. If the validation fails, the system will display the error message.
 4. User clicks the cancel button to exit the ADD codeword set form and get back to the codeword page.
 
+### ********Use Case 12********
+*** 
+**Title:** Removing Codeword Set Use Case    
+**Story:** This use case outlines how an instructor removes a code word set  
+**Primary Actor:** Instructor  
+**Level:** User goal  
+**Scope:** System  
+**Normal Sequence:**  
+1. Login to instructor homepage(FR 2)
+2. The instructor should select a particular codeword set(FR 6.6)
+3. The instructor needs to click delete codeword set(FR 6.16) 
+4. The instructor needs to reconfirm while deleting(FR 6.16)
+6. If confirmation is successful codeword is removed and the Home Page is displayed(FR 2.4)
+7. If confirmation is not successfully Home Page is displayed(FR 2.4)
+
+##### Use Case Login Diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/remove_codeword_usecase.PNG)
 
 ### ********Use Case 15********
 ***  
