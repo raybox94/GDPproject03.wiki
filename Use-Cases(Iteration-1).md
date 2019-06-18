@@ -35,5 +35,22 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ##### Use Case Login Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/login_usecase.PNG)
 
+### ********Use Case 3********
+***  
+**Title:** Forgot Password Use Case  
+**Story:** This use case presents how a user(Student/Instructor/Admin) can get back a lost when the user forgets the password.  
+**Primary Actor:** Instructor/Student/Admin    
+**Level:** User goal  
+**Scope:** System  
+**Normal Sequence:**  
 
+1. User clicks the forgot password link in the Login page. (FR 3.1)
+2. The system asks the user to enter the registered email. (FR 3.2)
+3. The system verifies if the email entered is present in the database and sends a password resetting link. (FR 3.3)
+4. The system prompts the user to enter email again if the email entered is incorrect. (FR 3.4)
+5. The system allows the user to create a new password using the emailed link. (FR 3.5)
+6. The system allows the user to login with the email and new password. (FR 3.5)
+
+##### Forgot Password Use Case Diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/forgot_password_usecase.PNG)
 
