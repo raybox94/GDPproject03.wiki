@@ -112,10 +112,25 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 2. The instructor should click on delete course button(FR 6.8)
 3. The instructor needs to reconfirm while deleting(FR 6.8)
 4. If confirmation is success particular course is removed and the Home page is displayed(FR 2.4)
-5. If confirmation is not success Home Page is displayed(FR 2.4)
+5. If confirmation is not success Home Page is displayed(FR 
 
 ##### Use Case Login Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/remove_course.PNG)
+
+### Use Case 8  
+***  
+**Title:** Updating Course duration use case  
+**Story:** This use case presents how an Instructor can update a particular course details   
+**Primary Actor:** Instructor   
+**Level:** User goal   
+**Scope:** System   
+**Normal Sequence:**   
+1. The instructor clicks on the course he wants to update. (FR 6.7)
+2. The instructor selects the start or end date that he wants to modify. (FR 6.10)
+3. The instructor updates the selected date (FR 6.10)
+4. The instructor clicks the confirm button which reflects the new changes (FR 6.10)
+##### Update Course Duration Diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/CourseDurationUpdate.PNG)
 
 ### ********Use Case 10********
 ***  
@@ -206,6 +221,7 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 
 ##### Update code word Use Case Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/remove_instructor_use_case.PNG)
+
 
 
 
