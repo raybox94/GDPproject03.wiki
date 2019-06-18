@@ -54,3 +54,19 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ##### Forgot Password Use Case Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/forgot_password_usecase.PNG)
 
+### ********Use Case 5********
+***  
+**Title:** Reveal codeword use case  
+**Story:** This use case presents how a student can reveal a codeword for a particular course.  
+**Primary Actor:** Student  
+**Level:** User goal  
+**Scope:** System  
+**Normal Sequence:**  
+
+1. The student clicks on the reveal button for a particular course to view the codeword. (FR 4.2)
+2. After clicking the reveal button the codeword will appear and reveal the codeword button is disabled. (FR 4.4)
+
+##### Reveal codeword use case diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/revealcodeword-student.PNG)
+ 
+
