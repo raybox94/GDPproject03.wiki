@@ -170,11 +170,11 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/Removestudent-usecase.PNG)
 
 ### ********Use Case 11********
-**Title**: Add codeword set use case
-**Story**: This use case outlines how a user(Instructor/Admin) add a codeword set 
-**Primary Actor**: Instructor/Admin
-**Level**: User goal
-**Scope**: System
+**Title**: Add codeword set use case  
+**Story**: This use case outlines how a user(Instructor/Admin) add a codeword set  
+**Primary Actor**: Instructor/Admin  
+**Level**: User goal  
+**Scope**: System  
 **Normal Sequence**:  
 1. User clicks the Add Codeword Set button on the Codeword page. 
 2. The system asks the user to enter the codeword set name and upload an excel file containing the codeword set.
@@ -241,13 +241,12 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update_codeword_usecase.PNG)
  
 ### ********Use Case 16********
-**Title**: View codeword in a codeword set
-**Story**: This use case outlines how a user(Instructor/Admin) view all the codewords in a codeword set 
-**Primary Actor**: Instructor/Admin
-**Level**: User goal
-**Scope**: System
-**Normal Sequence**:
-
+**Title**: View codeword in a codeword set  
+**Story**: This use case outlines how a user(Instructor/Admin) view all the codewords in a codeword set  
+**Primary Actor**: Instructor/Admin  
+**Level**: User goal  
+**Scope**: System  
+**Normal Sequence**:  
 1. The user logins to the home page.
 2. The user navigates to the codeword page.
 3. The user selects a particular codeword set on the codeword page. 
