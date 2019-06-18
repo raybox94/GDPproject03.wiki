@@ -17,3 +17,23 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 
 ##### Use Case SignUp Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/signup_usecase.PNG)
+
+### ********Use case 2********
+*** 
+**Title:** Login Use Case  
+**Story:** This use case outlines how a user(Student/Instructor/Admin) login to app  
+**Primary Actor:** Instructor/Student/Admin  
+**Level:** User goal  
+**Scope:** System  
+**Normal Sequence:**  
+1. User should enter username/email and password(FR 2.1, 2.2)
+2. Validations are done to username/email and password on the data stored in the database(FR 2.3)
+3. If validation is successful particular Home Page is displayed(FR 2.4)
+4. If validation is not success system will ask for login again(FR 2.5)
+5. If user forgot the password there is a forgot password link for creating a new password(FR 2.6)
+
+##### Use Case Login Diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/login_usecase.PNG)
+
+
+
