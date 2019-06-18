@@ -174,6 +174,25 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ##### Update code word Use Case Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update_codeword_usecase.PNG)
  
+### ********Use Case 18********
+***  
+**Title:** Removing Instructor
+**Story:** This use case shows how a instructor can be removed by an admin  
+**Primary Actor:** Admin
+**Level:** User goal  
+**Scope:** System  
+**Normal Sequence:**  
+
+1. Admin logins into the homepage. 
+2. He searches for a particular instructor. 
+3. He selects an instructor to remove. 
+4. Click on remove instructor.
+5. He confirms to remove an instructor. 
+6. Instructor successfully removed. 
+7. Redirect to Home page.
+
+##### Update code word Use Case Diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/remove_instructor_use_case.PNG)
 
 
 
