@@ -132,6 +132,23 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ##### Update Course Duration Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/CourseDurationUpdate.PNG)
 
+### Use Case 9
+***
+**Title:** Add a student to a particular course Case  
+**Story:** This use case outlines how an instructor can add student a particular course   
+**Primary Actor:** Instructor 
+**Level:** User goal  
+**Scope:** System  
+**Normal Sequence:**
+1. The instructor selects a course to which he wants to add the student and click on the add button
+3. The system asks the Instructor to enter student name and E-mail Id 
+4. When the Instructor clicks on the save button the system will validate if the E-mail Id is in the correct format,  any name has been entered
+	If the validations fail,  the system will display an error message
+	If the validations are successful, the system will insert the student to a particular course database and redirects to the courses page 
+5. Instructor clicks the cancel button if he wants to exit the ADD student form and get back to the home page.
+##### Add a student to a particular course use case Diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/Add_student_to_particular_course_usecase.PNG)
+
 ### ********Use Case 10********
 ***  
 **Title:** Remove student in a particular course   
