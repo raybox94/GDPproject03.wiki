@@ -101,7 +101,28 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 
 ##### Remove student Use Case Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/Removestudent-usecase.PNG)
+### ********Use Case 15********
+***  
+**Title:** Update particular codeword to codeword set  
+**Story:** This use case shows how a instructor can update a codeword from a particular codeword set.   
+**Primary Actor:** Instructor  
+**Level:** User goal   
+**Scope:** System   
+**Normal Sequence:**   
+
+1. The instructor logins into his homepage.(FR 2.4)
+2. He selects a particular codeword set.(FR 6.15)
+3. Search for a particular codeword.(FR 6.16)
+4. Click on the preferred update option. (FR 6.16)
+5. Modifying the codeword.(FR 6.16)
+5. Confirming to update  the codeword. (FR 6.16)
+6. Codeword successfully updated. 
+7. Redirecting to the same page. (FR 2.4)
+
+##### Update code word Use Case Diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update_codeword_usecase.PNG)
  
+
 
 
 
