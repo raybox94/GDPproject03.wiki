@@ -176,12 +176,12 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
  
 ### ********Use Case 18********
 ***  
-**Title:** Removing Instructor
-**Story:** This use case shows how a instructor can be removed by an admin  
-**Primary Actor:** Admin
-**Level:** User goal  
-**Scope:** System  
-**Normal Sequence:**  
+**Title:** Removing Instructor   
+**Story:** This use case shows how a instructor can be removed by an admin    
+**Primary Actor:** Admin  
+**Level:** User goal    
+**Scope:** System    
+**Normal Sequence:**    
 
 1. Admin logins into the homepage. 
 2. He searches for a particular instructor. 
