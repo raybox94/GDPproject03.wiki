@@ -252,6 +252,27 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 3. The user selects a particular codeword set on the codeword page. 
 4. The system redirects the user to the selected codeword set page.
 
+ ### Use Case 17
+***
+**Title:** Adding an instructor account
+**Story:** This use case outlines how an admin can add instructor account   
+**Primary Actor:** Admin
+**Level:** User goal  
+**Scope:** System  
+**Normal Sequence:**
+
+1.Admin login to his home page
+2.Admin clicks on add Instructor button
+3. The system asks for the name and the E-mail Id of the instructor
+4. The system validates if the Email Id is entered in the correct format and if the name is entered
+	If the validation fails, an error message will be displayed and will be asked to enter the name and the Email Id
+	If the validations are successful, the system will add the instructor and redirects to the homepage
+5. Admin clicks the cancel button if he wants to exit the add instructor and return to the homepage
+
+##### Add instructor Use Case Diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/Add_Instructor_usecase.PNG)
+
+
 ### ********Use Case 18********
 ***  
 **Title:** Removing Instructor   
