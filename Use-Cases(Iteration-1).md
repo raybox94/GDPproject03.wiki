@@ -85,16 +85,16 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ### ********Use Case 10********
 ***  
 **Title:** Remove student in a particular course   
-**Story:** This use case shows how a student can be deleted from a particular course. 
-**Primary Actor:** Instructor 
-**Level:** User goal  
-**Scope:** System  
-**Normal Sequence:**  
+**Story:** This use case shows how a student can be deleted from a particular course.  
+**Primary Actor:** Instructor  
+**Level:** User goal   
+**Scope:** System   
+**Normal Sequence:**   
 
-1. The instructor logins into his homepage. (FR 2.4)
-2. He selects a particular course. (FR 6.7)
-3. Search for a particular student. (FR 6.12)
-4. Click on remove student button. (FR 6.13)
+1. The instructor logins into his homepage. (FR 2.4)  
+2. He selects a particular course. (FR 6.7)  
+3. Search for a particular student. (FR 6.12)  
+4. Click on remove student button. (FR 6.13)  
 5. Confirming to remove the student button. (FR 6.13) 
 6. A student successfully removed. 
 7. Redirecting to the homepage. (FR 2.4)
