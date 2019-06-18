@@ -134,6 +134,23 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 6. A student successfully removed. 
 7. Redirecting to the homepage. (FR 2.4)
 
+
+### ********Use Case 11********
+**Title**: Add codeword set use case
+**Story**: This use case outlines how a user(Instructor/Admin) add a codeword set 
+**Primary Actor**: Instructor/Admin
+**Level**: User goal
+**Scope**: System
+**Normal Sequence**:
+
+1. User clicks the Add Codeword Set button on the Codeword page. 
+2. The system asks the user to enter the codeword set name and upload an excel file containing the codeword set.
+3. User clicks the create button and system will validate if the user has entered the codeword set name and the excel file contains unique code words in a correct format.
+	a. If the validation is successful, the system will insert the codeword set in the database and redirect the user 
+           to the Codeword set page.
+	b. If the validation fails, the system will display the error message.
+4. User clicks the cancel button to exit the ADD codeword set form and get back to the codeword page.
+
 ##### Remove student Use Case Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/Removestudent-usecase.PNG)
 ### ********Use Case 15********
