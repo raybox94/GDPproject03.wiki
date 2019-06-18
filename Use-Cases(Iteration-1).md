@@ -54,6 +54,19 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ##### Forgot Password Use Case Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/forgot_password_usecase.PNG)
 
+### Use Case 4
+***
+**Title:** logOut Use Case  
+**Story:** Student/Instructor/Admin can signout once the task is done   
+**Primary Actor:** Instructor/Student/Admin  
+**Level:** User goal  
+**Scope:** System  
+**Normal Sequence:**
+1.Once a user(Admin/Instructor/Student) clicks on the logout button, the system returns the user to the login page, and their session is deleted.
+
+##### Logout Use Case Diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/logout_usecase.PNG)
+
 ### ********Use Case 5********
 ***  
 **Title:** Reveal codeword use case  
