@@ -82,6 +82,24 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ##### Reveal codeword use case diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/revealcodeword-student.PNG)
  
+### ********Use Case 6********
+**Title**: Add course use case
+**Story**: This use case outlines how a user adds a course
+**Primary Actor**: Instructor
+**Level**: User goal
+**Scope**: System
+**Normal Sequence**:
+
+1. Instructor clicks the add course button on the home page.
+2. The system asks the instructor to fills the course name, course duration, select codeword set from the dropdown, select 
+   the excel file with student list, the start survey URL(optional) and the end survey URL(optional).
+4. Instructor clicks the create button and system will validate if codeword set name has been entered, any codeword set 
+   has been selected and the excel contains the student list in a correct format.
+	a. If validation fails, the system will display the error message.
+	b. If validation is successful, the system will insert the course data into the database and redirects the 
+           instructor to the home page.
+5. Instructor clicks the cancel button to exit the ADD course form and get back to the home page.
+
 ### ********Use Case 10********
 ***  
 **Title:** Remove student in a particular course   
