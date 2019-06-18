@@ -210,9 +210,9 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 **Level:** User goal  
 **Scope:** System  
 **Normal Sequence:**
-1.User(Instructor/Admin) login to his home page
+1. User(Instructor/Admin) login to his home page
 2. The user selects a particular codeword set
-3.click on delete codeword button for a particular codeword set
+3. click on delete codeword button for a particular codeword set
 4. User needs to confirm to delete the codeword
 5. The codeword successfully deleted and redirects to the homepage
 ##### Remove codeword from a particular codeword set use case Diagram
