@@ -13,9 +13,10 @@ Functional requirements define the functions of the system or its components whe
 |2.      |**Login functional requirements**| | |
 |2.1     |The system SHALL allow the user(Student/Instructor/Admin) to login with credentials(Username,Password) |  | |
 |2.2     |The system SHALL hide the password with bullets(*) while the user is entering password| | |
-|2.3     |The system SHALL redirect the user to home page based on the respective role| | | 
-|2.4     |The system SHALL display an error message "Invalid Username"/"Invalid Password" if incorrect data entered| | |
-|2.5     |The system SHALL provide a "forgot password" link in case the users forget their password| | |
+|2.3     |The system SHALL validate the credentials entered by the user against those present in the database| | | 
+|2.4     |The system SHALL redirect the user to home page based on the respective role| | | 
+|2.5     |The system SHALL display an error message "Invalid Username"/"Invalid Password" if incorrect data entered| | |
+|2.6     |The system SHALL provide a "forgot password" link in case the users forget their password| | |
 |3.      |**Forgot password functional requirements**| | |
 |3.1     |The system SHALL redirect the user to forgot password page when forgot password link is clicked on login page| | |
 |3.2     |The system SHALL ask the user to enter the email that he registered with during sign-up| | | 
