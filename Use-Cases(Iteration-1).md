@@ -204,8 +204,8 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 
 ### Use Case 13  
 ***  
-**Title:** Add particular code to code word set word use case  
-**Story:** This use case shows how a Instructor can update a code word from a particular code word set  
+**Title:** Add particular code word to code word set Use Case  
+**Story:** This use case shows how an Instructor can update a code word from a particular code word set  
 **Primary Actor:** Instructor   
 **Level:** User goal    
 **Scope:** System    
