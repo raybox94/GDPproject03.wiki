@@ -90,15 +90,16 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 **Level**: User goal  
 **Scope**: System  
 **Normal Sequence**:  
-1. Instructor clicks the add course button on the home page.
-2. The system asks the instructor to fills the course name, course duration, select codeword set from the dropdown, select 
+1. The user login to the homepage.
+2. The user clicks the add course button on the home page.
+3. The system asks the instructor to fills the course name, course duration, select codeword set from the dropdown, select 
    the excel file with student list, the start survey URL(optional) and the end survey URL(optional).
-4. Instructor clicks the create button and system will validate if codeword set name has been entered, any codeword set 
+5. The user clicks the create button and system will validate if codeword set name has been entered, any codeword set 
    has been selected and the excel contains the student list in a correct format.
 	a. If validation fails, the system will display the error message.
 	b. If validation is successful, the system will insert the course data into the database and redirects the 
            instructor to the home page.
-5. Instructor clicks the cancel button to exit the ADD course form and get back to the home page.
+6. The user clicks the cancel button to exit the ADD course form and get back to the home page.
 
 ##### Add course use case diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/AddCourse.png)
@@ -174,19 +175,26 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/Removestudent-usecase.PNG)
 
 ### ********Use Case 11********
+***
 **Title**: Add codeword set use case  
 **Story**: This use case outlines how a user(Instructor/Admin) add a codeword set  
 **Primary Actor**: Instructor/Admin  
 **Level**: User goal  
 **Scope**: System  
-**Normal Sequence**:  
-1. User clicks the Add Codeword Set button on the Codeword page. 
-2. The system asks the user to enter the codeword set name and upload an excel file containing the codeword set.
-3. User clicks the create button and system will validate if the user has entered the codeword set name and the excel file contains unique code words in a correct format.
+**Normal Sequence**:
+1. The user login to the homepage.
+2. The user navigates to the codeword page. 
+3. The user clicks the Add Codeword Set button on the Codeword page. 
+4. The system asks the user to enter the codeword set name and upload an excel file containing the codeword set.
+5. User clicks the create button and system will validate if the user has entered the codeword set name and the excel file 
+   contains unique code words in a correct format.
 	a. If the validation is successful, the system will insert the codeword set in the database and redirect the user 
            to the Codeword set page.
 	b. If the validation fails, the system will display the error message.
 4. User clicks the cancel button to exit the ADD codeword set form and get back to the codeword page.
+
+##### Add codeword set Use Case Diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/AddCodewordSet.png)
 
 ### ********Use Case 12********
 *** 
