@@ -271,13 +271,12 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 
  ### Use Case 17
 ***
-**Title:** Adding an instructor account
-**Story:** This use case outlines how an admin can add instructor account   
-**Primary Actor:** Admin
+**Title:** Adding an instructor account  
+**Story:** This use case outlines how an admin can add instructor account     
+**Primary Actor:** Admin  
 **Level:** User goal  
 **Scope:** System  
-**Normal Sequence:**
-
+**Normal Sequence:**  
 1.Admin login to his home page
 2.Admin clicks on add Instructor button
 3. The system asks for the name and the E-mail Id of the instructor
@@ -312,13 +311,12 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 
 
 ### ********Use Case 19********
-**Title**: Give permission to the instructor account request
-**Story**: This use case outlines how an admin can give permission to a user who wants to register as an instructor. 
-**Primary Actor**: Admin
-**Level**: User goal
-**Scope**: System
-**Normal Sequence**:
-
+**Title**: Give permission to the instructor account request  
+**Story**: This use case outlines how an admin can give permission to a user who wants to register as an instructor.  
+**Primary Actor**: Admin  
+**Level**: User goal  
+**Scope**: System  
+**Normal Sequence**:  
 1. The user logins to the home page.
 2. The user navigates to the request page.
 3. The user selects a particular request from the list.
