@@ -81,8 +81,9 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 
 ##### Reveal codeword use case diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/revealcodeword-student.PNG)
- 
+
 ### ********Use Case 6********
+***
 **Title**: Add course use case  
 **Story**: This use case outlines how a user adds a course  
 **Primary Actor**: Instructor  
@@ -98,6 +99,9 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 	b. If validation is successful, the system will insert the course data into the database and redirects the 
            instructor to the home page.
 5. Instructor clicks the cancel button to exit the ADD course form and get back to the home page.
+
+##### Add course use case diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/AddCourse.png)
 
 ### ********Use Case 7********
 *** 
