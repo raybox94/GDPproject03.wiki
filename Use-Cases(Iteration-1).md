@@ -202,22 +202,39 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ##### Use Case Login Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/remove_codeword_usecase.PNG)
 
- ### Use Case 14
-***
-**Title:** Remove particular codeword from codeword set 
-**Story:** This use case outlines how an instructor can remove codeword from a particular codeword set   
-**Primary Actor:** Instructor/Admin
-**Level:** User goal  
-**Scope:** System  
-**Normal Sequence:**
-1. User(Instructor/Admin) login to his home page
-2. The user selects a particular codeword set
-3. click on delete codeword button for a particular codeword set
-4. User needs to confirm to delete the codeword
-5. The codeword successfully deleted and redirects to the homepage
-##### Remove codeword from a particular codeword set use case Diagram
-![](https://github.com/raybox94/GDPproject03/blob/master/usecase/remove_codeword_from_codewordset_usecase.PNG)
+### Use Case 13  
+***  
+**Title:** Add particular code to code word set word use case  
+**Story:** This use case shows how a Instructor can update a code word from a particular code word set  
+**Primary Actor:** Instructor   
+**Level:** User goal    
+**Scope:** System    
+**Normal Sequence:**  
 
+1. The instructor clicks on the course button he wants to update (FR 6.7)  
+2. The instructor shall click on a button that displays the code word set for the course selected (FR 6.16)  
+3. The instructor shall click add code word button (FR 6.16)  
+4. The instructor enters the code word he chooses to add (FR 6.16)  
+5. The instructor clicks the confirm button which reflects the new changes (FR 6.16)  
+  
+##### Add code word to a code word set Use Case Diagram  
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/AddCodeWord.PNG)  
+
+ ### Use Case 14
+***  
+**Title:** Remove particular codeword from codeword set   
+**Story:** This use case outlines how an instructor can remove codeword from a particular codeword set     
+**Primary Actor:** Instructor/Admin  
+**Level:** User goal    
+**Scope:** System    
+**Normal Sequence:**  
+1. User(Instructor/Admin) login to his home page  
+2. The user selects a particular codeword set  
+3. click on delete codeword button for a particular codeword set  
+4. User needs to confirm to delete the codeword  
+5. The codeword successfully deleted and redirects to the homepage  
+##### Remove codeword from a particular codeword set use case Diagram  
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/remove_codeword_from_codewordset_usecase.PNG)  
 
 ### ********Use Case 15********
 ***  
