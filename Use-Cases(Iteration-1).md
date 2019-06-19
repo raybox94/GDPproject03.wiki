@@ -270,6 +270,7 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update_codeword_usecase.PNG)
  
 ### ********Use Case 16********
+***
 **Title**: View codeword in a codeword set  
 **Story**: This use case outlines how a user(Instructor/Admin) view all the codewords in a codeword set  
 **Primary Actor**: Instructor/Admin  
@@ -281,7 +282,7 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 3. The user selects a particular codeword set on the codeword page. 
 4. The system redirects the user to the selected codeword set page.
 
- ### Use Case 17
+### Use Case 17
 ***
 **Title:** Adding an instructor account  
 **Story:** This use case outlines how an admin can add instructor account     
