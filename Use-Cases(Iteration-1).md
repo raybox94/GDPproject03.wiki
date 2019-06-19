@@ -340,3 +340,20 @@ a. If the user clicks on the accept button, the system will update the user role
 b. If the user clicks on the decline button, the system will redirects the user to the request page and send the 
    notification to the requestor.
 
+
+### Use Case 20
+***  
+**Title:** Updating Students in a Course use case  
+**Story:** This use case presents how an Instructor can update students in a particular course  
+**Primary Actor:** Instructor  
+**Level:** User goal   
+**Scope:** System   
+**Normal Sequence:**  
+  
+1. The instructor clicks on the course button he wants to update (FR 6.7)  
+2. The instructor shall click on a student from the list of student populated (FR 6.13)  
+3. The instructor shall select the field he chooses to modify(6.13)  
+4. The instructor clicks the confirm button which reflects the new changes (FR 6.13)  
+
+##### Update student in a course Use Case Diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/UpdateStudent.PNG)
