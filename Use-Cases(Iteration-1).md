@@ -95,10 +95,10 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 3. The system asks the instructor to fills the course name, course duration, select codeword set from the dropdown, select 
    the excel file with student list, the start survey URL(optional) and the end survey URL(optional).
 5. The user clicks the create button and system will validate if codeword set name has been entered, any codeword set 
-   has been selected and the excel contains the student list in a correct format.
-	a. If validation fails, the system will display the error message.
+   has been selected and the excel contains the student list in a correct format.  
+	a. If validation fails, the system will display the error message.  
 	b. If validation is successful, the system will insert the course data into the database and redirects the 
-           instructor to the home page.
+           instructor to the home page.  
 6. The user clicks the cancel button to exit the ADD course form and get back to the home page.
 
 ##### Add course use case diagram
@@ -187,9 +187,9 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 3. The user clicks the Add Codeword Set button on the Codeword page. 
 4. The system asks the user to enter the codeword set name and upload an excel file containing the codeword set.
 5. User clicks the create button and system will validate if the user has entered the codeword set name and the excel file 
-   contains unique code words in a correct format.
+   contains unique code words in a correct format.  
 	a. If the validation is successful, the system will insert the codeword set in the database and redirect the user 
-           to the Codeword set page.
+           to the Codeword set page.  
 	b. If the validation fails, the system will display the error message.
 4. User clicks the cancel button to exit the ADD codeword set form and get back to the codeword page.
 
@@ -324,6 +324,7 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 
 
 ### ********Use Case 19********
+***
 **Title**: Give permission to the instructor account request  
 **Story**: This use case outlines how an admin can give permission to a user who wants to register as an instructor.  
 **Primary Actor**: Admin  
@@ -333,7 +334,9 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 1. The user logins to the home page.
 2. The user navigates to the request page.
 3. The user selects a particular request from the list.
-4. The user clicks the accept button or decline button:
-      a. If the user clicks on the accept button, the system will update the user role as an instructor in the database and redirects the user to the request page. 
-      b. If the user clicks on the decline button, the system will redirects the user to the request page and send the notification to the requestor.
+4. The user clicks the accept button or decline button  
+a. If the user clicks on the accept button, the system will update the user role as an instructor in the database and 
+   redirects the user to the request page.  
+b. If the user clicks on the decline button, the system will redirects the user to the request page and send the 
+   notification to the requestor.
 
