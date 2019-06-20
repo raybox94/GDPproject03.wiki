@@ -17,3 +17,36 @@
 
 ### 6. Student Home Page mobile view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/student_mobile_home_ui.png)
+
+### 7. Instructor Home Page
+![](https://github.com/raybox94/GDPproject03/blob/master/design/instructor_home_ui.png)
+
+### 8. Instructor-Course page
+![](https://github.com/raybox94/GDPproject03/blob/master/design/instructor_course_home.png)
+
+### 9. Add Course Page
+![](https://github.com/raybox94/GDPproject03/blob/master/design/add_course.png)
+
+### 10. Add Codeword set Page
+![](https://github.com/raybox94/GDPproject03/blob/master/design/add_codeword_set_ui.png)
+
+### 11. View Codeword Page
+![](https://github.com/raybox94/GDPproject03/blob/master/design/view_codeword_ui.png)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
