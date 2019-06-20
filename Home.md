@@ -8,6 +8,7 @@
 - [Use Cases(Iteration 1)](https://github.com/raybox94/GDPproject03/wiki/Use-Cases(Iteration-1))
 - [Functional Requirements(Iteration 1)](https://github.com/raybox94/GDPproject03/wiki/Functional-Requirements-List(Iteration-1))
 - [UI Sketches(Iteration 1)](https://github.com/raybox94/GDPproject03/wiki/UI-Sketches)
+- [Data Management Plan](https://github.com/raybox94/GDPproject03/wiki/Data-Management-Plan)
 
 ### Meeting Minutes
 - [Client Meeting: June 13](https://github.com/raybox94/GDPproject03/wiki/Client-Meeting:-June-13)
