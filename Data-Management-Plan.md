@@ -90,20 +90,20 @@ The password of every user will be encrypted before storing it to the database. 
 ]    
 
 ### StudentCourse
-[
-    {
-        email_id: 'S533987@nwmissouri.edu',
-        course_name: 'GDP I',
-        codeword: 'Bearcat',
-        isRevealed: true 
-    },
-    {
-        email_id: 'S533987@nwmissouri.edu',
-        course_name: 'Data Visualization',
-        codeword: 'Elephant',
-        isRevealed: false 
-    }
-]
+[   
+    {   
+        email_id: 'S533987@nwmissouri.edu',  
+        course_name: 'GDP I',  
+        codeword: 'Bearcat',  
+        isRevealed: true   
+    },    
+    {  
+        email_id: 'S533987@nwmissouri.edu',  
+        course_name: 'Data Visualization',  
+        codeword: 'Elephant',  
+        isRevealed: false   
+    }    
+]  
 
 
 
