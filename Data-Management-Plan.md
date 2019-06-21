@@ -106,6 +106,55 @@ The password of every user will be encrypted before storing it to the database. 
         isRevealed: false   
     }    
 ]  
+### codeword  
+[  
+   
+    {  
+        codewordset:'Large set',  
+        codeword:   'Apple',  
+        is_assigned: true  
+    },  
+    {  
+        codewordset:'Large set',  
+        codeword: 'Bearcat',  
+        is_assigned: true  
+    },  
+    {  
+        codewordset:'Large set',  
+        codeword: 'Cow',  
+        is_assigned: false  
+    },  
+    {  
+        codewordset:'Small set',  
+        codeword: 'Donkey',  
+        is_assigned: true  
+    },  
+    {  
+        codewordset:'Small set',  
+        codeword: 'Elephant',  
+        is_assigned: true  
+    },  
+    {  
+        codewordset:'Small set',  
+        codeword:  'Fish',  
+        is_assigned: false  
+    },  
+    {  
+        codewordset:'Adb set',  
+        codeword: 'Giraffe',  
+        is_assigned: false  
+    },  
+    {  
+        codewordset:'Adb set',  
+        codeword: 'Horse',  
+        is_assigned: false  
+    },  
+    {  
+        codewordset:'Adb set',  
+        codeword: 'Ibis',  
+        is_assigned: false  
+    }  
+]  
 
 
 
