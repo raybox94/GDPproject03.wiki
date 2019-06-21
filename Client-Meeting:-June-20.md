@@ -1,7 +1,7 @@
-# Client Meeting: June 20
-
 ## Initial Question and Answer session:
 Date: 06/20/2019  
+Start time: 10:30 AM
+End time: 12:00 PM
 
 ## Participants  
 ### Client
@@ -26,9 +26,8 @@ Anuraag Naidu Sanakkayala
 8. Should students click on a button to reveal the code word for a course every time they log in?
 9. Do code words have an expiration date?
 10. When an instructor is deleted what all are included in the cascade delete?
-11. Is there a restriction on database to be used?
+11. Is there a restriction on the database to be used?
 12. Can a user register as both student and instructor?
-
 
 ## Answers Provided:
 1. Admin cannot add classes but can add code word sets.
@@ -43,12 +42,6 @@ Anuraag Naidu Sanakkayala
 10. When an instructor is deleted, the instructor and his code word sets should be deleted but student list should be retained.
 11. There is specific database restriction but the one selected should be easy to use, fast and scalable.
 12. A user can register as a student and instructor but should use different emails.
-
-
-
-
-
-
 
 ## Minutes of Client Meeting with Group 03.
 Date: 06/20/2019  
@@ -78,7 +71,6 @@ Clearing out more ambiguities on requirements and acquiring client response to p
 2. Only Course name and reveal code word should be populated in Mobile view. Student details should be avoided.  
 3. Reveal the code word button is only for sending an acknowledgment to the instructor and should disappear once it is clicked.
 4. There should not be any drop downs in mobile view unless the client is convinced that they are necessary.
-
 
 ### Instructor Home page:
 1. The number of students who revealed the code word should be displayed in the xx/yy format where xx and yy are positive integers.
