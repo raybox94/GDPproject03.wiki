@@ -91,3 +91,14 @@ The password of every user will be encrypted before storing it to the database. 
 ## Data Scheme
 
 We are using NOSQl database below is sample data schema.
+
+**var course** = new Schema({  
+    &nbsp;&nbsp;&nbsp;&nbsp; course_name: { type: String, required: true },  
+    &nbsp;&nbsp;&nbsp;&nbsp; start_date: { type: Date },  
+    &nbsp;&nbsp;&nbsp;&nbsp; end_date: { type: Date },  
+    &nbsp;&nbsp;&nbsp;&nbsp; codewordsetkey: { type: String },  
+    &nbsp;&nbsp;&nbsp;&nbsp; preSurveyURL: { type: String },  
+    &nbsp;&nbsp;&nbsp;&nbsp; postSurveyURL: { type: String },  
+    &nbsp;&nbsp;&nbsp;&nbsp; created_at: { type: Date, default: Date.now },  
+    &nbsp;&nbsp;&nbsp;&nbsp; updated_at: { type: Date }  
+});  
