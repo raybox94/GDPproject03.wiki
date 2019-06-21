@@ -48,6 +48,14 @@ Clearing out more ambiguities on requirements and acquiring client response to p
    have to drop the course and recreate it with a new student set 
    and the code word set. This is done for the purpose of maintaining
    anonymity.
+5. Default code word sets cannot be deleted by instructor but
+   they can be edited by an instructor.
+
+### Admin home page:
+1. Admin home page should show the pending instructor requests.   
+2. Admin does not have privileges to edit the default code words.
+
+
 
 
    
