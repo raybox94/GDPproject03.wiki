@@ -7,7 +7,7 @@ Looking at the data required and its usage in this application, we have decided 
 ## Summary of data storage
 
 Below are the documents and the fields we are planning to use in the database:  
-**User Details:** email_id, first_name, last_name, password, role, is_active, last_login,created_at, updated_at
+**User Details:** email_id, first_name, last_name, password, role, is_active, last_login,created_at, updated_at  
 **Course Details:** course_name, start_date, end_date, codewordset_name, pre_survey_url, post_survey_url, created_at, updated_at 
 
 ## Data Security
@@ -31,7 +31,7 @@ The password of every user will be encrypted before storing it to the database. 
     &nbsp;},  
     &nbsp;{    
     &nbsp;&nbsp;    email_id: 'S533943@nwmissouri.edu',  
-    &nbsp;&nbsp;    first_name: 'Raayan',  
+    &nbsp;&nbsp;    first_name: 'Rayaan',  
     &nbsp;&nbsp;    last_name: 'Ahmed',  
     &nbsp;&nbsp;    password: [encrypted, hidden],  
     &nbsp;&nbsp;    role: 'admin',  
@@ -52,4 +52,38 @@ The password of every user will be encrypted before storing it to the database. 
     &nbsp;&nbsp;    updated_at: '2019-06-18T04:00:00'  
     &nbsp;}
 
-]
+]  
+
+### Course
+[  
+    &nbsp;{  
+    &nbsp;&nbsp;    course_name: 'GDP I',  
+    &nbsp;&nbsp;    start_date: '2019-06-19T00:00:00',  
+    &nbsp;&nbsp;    end_date: '2019-07-19T00:00:00',  
+    &nbsp;&nbsp;    codewordsetKey: 'Large Set',  
+    &nbsp;&nbsp;    preSurveyURL: http://survey.com/1234,  
+    &nbsp;&nbsp;    postSurveyURL: http://survey.com/1235,  
+    &nbsp;&nbsp;    created_at: '2019-06-15T02:00:00',  
+    &nbsp;&nbsp;    updated_at: '2019-06-15T02:00:00'       
+    &nbsp;},  
+    &nbsp;{  
+    &nbsp;&nbsp;    course_name: 'Data Visualization',  
+    &nbsp;&nbsp;    start_date: '2019-06-19T00:00:00',  
+    &nbsp;&nbsp;    end_date: '2019-07-19T00:00:00',  
+    &nbsp;&nbsp;    codewordsetKey: 'Small Set',  
+    &nbsp;&nbsp;    preSurveyURL: http://survey.com/1222,  
+    &nbsp;&nbsp;    postSurveyURL: http://survey.com/1223,  
+    &nbsp;&nbsp;    created_at: '2019-06-15T02:00:00',  
+    &nbsp;&nbsp;    updated_at: '2019-06-15T02:00:00'  
+    &nbsp;},  
+    &nbsp;{  
+    &nbsp;&nbsp;    course_name: 'Advance Database',  
+    &nbsp;&nbsp;    start_date: '2019-06-19T00:00:00',  
+    &nbsp;&nbsp;    end_date: '2019-07-19T00:00:00',  
+    &nbsp;&nbsp;    codewordsetKey: 'Adb Set',  
+    &nbsp;&nbsp;    preSurveyURL: http://survey.com/1222,  
+    &nbsp;&nbsp;    postSurveyURL: http://survey.com/1223,  
+    &nbsp;&nbsp;    created_at: '2019-06-15T02:00:00',  
+    &nbsp;&nbsp;    updated_at: '2019-06-15T02:00:00'  
+    &nbsp;}  
+]  
