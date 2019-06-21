@@ -9,6 +9,7 @@ Looking at the data required and its usage in this application, we have decided 
 Below are the documents and the fields we are planning to use in the database:  
 **User Details:** email_id, first_name, last_name, password, role, is_active, last_login,created_at, updated_at  
 **Course Details:** course_name, start_date, end_date, codewordset_name, pre_survey_url, post_survey_url, created_at, updated_at 
+**StudentCourse Details:** email_id, course_name, codeword_name, is_revealed 
 
 ## Data Security
 
@@ -88,9 +89,12 @@ The password of every user will be encrypted before storing it to the database. 
     &nbsp;}  
 ]  
 
+
+
+
 ## Data Scheme
 
-We are using NOSQl database below is sample data schema.
+We are using a NoSQL database below is sample data schema.
 
 **var course** = new Schema({  
     &nbsp;&nbsp;&nbsp;&nbsp; course_name: { type: String, required: true },  
@@ -102,3 +106,4 @@ We are using NOSQl database below is sample data schema.
     &nbsp;&nbsp;&nbsp;&nbsp; created_at: { type: Date, default: Date.now },  
     &nbsp;&nbsp;&nbsp;&nbsp; updated_at: { type: Date }  
 });  
+
