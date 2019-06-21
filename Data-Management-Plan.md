@@ -177,5 +177,11 @@ We are using a NoSQL database below is sample data schema.
     &nbsp;&nbsp;&nbsp;&nbsp; course_name: {type: String, required: true},    
     &nbsp;&nbsp;&nbsp;&nbsp; codeword: {type: String},    
     &nbsp;&nbsp;&nbsp;&nbsp; isRevealed: {type: Boolean, default: false}    
-});  
+});     
+**var codeword** = new Schema({    
+    &nbsp;&nbsp;&nbsp;&nbsp; codewordset: {type: String, required: true},    
+    &nbsp;&nbsp;&nbsp;&nbsp; codeword: {type: String, required: true},    
+    &nbsp;&nbsp;&nbsp;&nbsp; is_assigned: {type: Boolean, default: false}    
+});    
+
 
