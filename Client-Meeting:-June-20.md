@@ -16,7 +16,7 @@ Rayaan Ahmed
 Anuraag Naidu Sanakkayala     
 
 ## Questions Asked:
-1. Can Admin make classes?
+1. Can Admin add classes?
 2. Are non-default code words visible to Instructors?
 3. Code word is editable by instructors but when to lock?
 4. In what format should the list of students be uploaded?
@@ -26,7 +26,23 @@ Anuraag Naidu Sanakkayala
 8. Should students click on a button to reveal the code word for a course every time they log in?
 9. Do code words have an expiration date?
 10. When an instructor is deleted what all are included in the cascade delete?
+11. Is there a restriction on database to be used?
+12. Can a user register as both student and instructor?
 
+
+## Answers Provided:
+1. Admin cannot add classes but can add code word sets.
+2. They can be sharable by instructors but it is a design decision on how they can be shared.
+3. Code words should be locked but when to lock should be a thoughtful design decision.
+4. Excel and CSV files should be accepted. Also, it should provide a suggestion on the format of entering student names.
+5. Admin should only be one. Earlier we thought admin can grant admin privileges to other users but now client clearly said admin is only one role.
+6. Students should be given an option to copy code words to clip board by clicking on a button.
+7. There should be an error message "email already exits" in case a users tries to register with a same email twice.
+8. Reveal code word button should be active only while revealing the code word for the first time. It's sole purpose is to send acknowledment to instructor. A code word should directly populate for subsequents logins by student. 
+9. Code words do not have an expiration date.
+10. When an instructor is deleted, the instructor and his code word sets should be deleted but student list should be retained.
+11. There is specific database restriction but the one selected should be easy to use, fast and scalable.
+12. A user can register as a student and instructor but should use different emails.
 
 
 
