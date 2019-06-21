@@ -8,7 +8,7 @@ Looking at the data required and its usage in this application, we have decided 
 
 Below are the documents and the fields we are planning to use in the database:  
 **User Details:** email_id, first_name, last_name, password, role, is_active, last_login,created_at, updated_at  
-**Course Details:** course_name, start_date, end_date, codewordset_name, pre_survey_url, post_survey_url, created_at, updated_at 
+**Course Details:** course_name, start_date, end_date, codewordset_name, pre_survey_url, post_survey_url, created_at, updated_at   
 **StudentCourse Details:** email_id, course_name, codeword_name, is_revealed 
 
 ## Data Security
@@ -87,8 +87,23 @@ The password of every user will be encrypted before storing it to the database. 
     &nbsp;&nbsp;    created_at: '2019-06-15T02:00:00',  
     &nbsp;&nbsp;    updated_at: '2019-06-15T02:00:00'  
     &nbsp;}  
-]  
+]    
 
+### StudentCourse
+[
+    {
+        email_id: 'S533987@nwmissouri.edu',
+        course_name: 'GDP I',
+        codeword: 'Bearcat',
+        isRevealed: true 
+    },
+    {
+        email_id: 'S533987@nwmissouri.edu',
+        course_name: 'Data Visualization',
+        codeword: 'Elephant',
+        isRevealed: false 
+    }
+]
 
 
 
