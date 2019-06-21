@@ -1,8 +1,8 @@
-## Initial Question and Answer session:
-Date: 06/20/2019  
-Start time: 10:30 AM
-End time: 12:00 PM
-
+## Initial Question and Answer session:  
+Date: 06/20/2019   
+Start time: 10:30 AM  
+End time: 12:00 PM  
+  
 ## Participants  
 ### Client
 Dr. Charles Hoot
