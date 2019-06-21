@@ -14,39 +14,39 @@ User Details: email_id, first_name, last_name, password, role, is_active, last_l
 ## Sample Documents
 
 ### User document
-[
-    {
-        email_id:'S533987@nwmissouri.edu',
-        first_name:'Ankit',
-        last_name:'Prakash',
-        password: [encrypted, hidden],
-        role:'student',
-        isActive: true,
-        last_login:'2019-06-21T05:00:00',
-        created_at:'2019-06-20T04:00:00',
-        updated_at:'2019-06-20T04:00:00'
-    },
-    {
-        email_id:'S533943@nwmissouri.edu',
-        first_name:'Raayan',
-        last_name:'Ahmed',
-        password: [encrypted, hidden],
-        role:'admin',
-        isActive: true,
-        last_login:'2019-06-19T03:00:00',
-        created_at:'2019-06-18T04:00:00',
-        updated_at:'2019-06-18T04:00:00'
-    },
-    {
-        email_id:'S533943@nwmissouri.edu',
-        first_name:'Nathan',
-        last_name:'Eloe',
-        password: [encrypted, hidden],
-        role:'instructor',
-        isActive: false,
-        last_login:'2019-06-19T03:00:00',
-        created_at:'2019-06-18T04:00:00',
-        updated_at:'2019-06-18T04:00:00'
-    },
+[  
+    &nbsp;{  
+     &nbsp;&nbsp;   email_id: 'S533987@nwmissouri.edu',  
+     &nbsp;&nbsp;   first_name: 'Ankit',  
+     &nbsp;&nbsp;   last_name: 'Prakash',  
+     &nbsp;&nbsp;   password: [encrypted, hidden],  
+     &nbsp;&nbsp;   role: 'student',  
+     &nbsp;&nbsp;   isActive: true,  
+     &nbsp;&nbsp;   last_login: '2019-06-21T05:00:00',  
+     &nbsp;&nbsp;   created_at: '2019-06-20T04:00:00',  
+     &nbsp;&nbsp;   updated_at: '2019-06-20T04:00:00'  
+    &nbsp;},  
+    &nbsp;{    
+    &nbsp;&nbsp;    email_id: 'S533943@nwmissouri.edu',  
+    &nbsp;&nbsp;    first_name: 'Raayan',  
+    &nbsp;&nbsp;    last_name: 'Ahmed',  
+    &nbsp;&nbsp;    password: [encrypted, hidden],  
+    &nbsp;&nbsp;    role: 'admin',  
+    &nbsp;&nbsp;    isActive: true,  
+    &nbsp;&nbsp;    last_login: '2019-06-19T03:00:00',  
+    &nbsp;&nbsp;    created_at: '2019-06-18T04:00:00',  
+    &nbsp;&nbsp;    updated_at: '2019-06-18T04:00:00'  
+    &nbsp;},  
+    &nbsp;{  
+    &nbsp;&nbsp;    email_id: 'S533943@nwmissouri.edu',  
+    &nbsp;&nbsp;    first_name: 'Nathan',  
+    &nbsp;&nbsp;    last_name: 'Eloe',  
+    &nbsp;&nbsp;    password: [encrypted, hidden],  
+    &nbsp;&nbsp;    role: 'instructor',  
+    &nbsp;&nbsp;    isActive: false,  
+    &nbsp;&nbsp;    last_login: '2019-06-19T03:00:00',  
+    &nbsp;&nbsp;    created_at: '2019-06-18T04:00:00',  
+    &nbsp;&nbsp;    updated_at: '2019-06-18T04:00:00'  
+    &nbsp;}
 
 ]
