@@ -38,6 +38,16 @@ Clearing out more ambiguities on requirements and acquiring client response to p
 1. The number of students who revealed the code word should be 
    displayed in xx/yy format where xx and yy are positive integers.
 2. The instructor should not have access to see the students 
-   who revealed the code words. They can only see how many students 
-   have actually revealed their code words.
+   who revealed the code words. Instructors can only see the 
+   number of students who have actually revealed their code words.
+3. Instructors can edit the names of students but they cannot edit
+   the email addresses of students.
+4. Once a code word set is uploaded, instructors will be able to 
+   edit the uploaded code words only till they are published. 
+   In case more students join the course later, instructors will
+   have to drop the course and recreate it with a new student set 
+   and the code word set. This is done for the purpose of maintaining
+   anonymity.
 
+
+   
