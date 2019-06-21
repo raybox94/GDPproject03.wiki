@@ -120,5 +120,11 @@ We are using a NoSQL database below is sample data schema.
     &nbsp;&nbsp;&nbsp;&nbsp; postSurveyURL: { type: String },  
     &nbsp;&nbsp;&nbsp;&nbsp; created_at: { type: Date, default: Date.now },  
     &nbsp;&nbsp;&nbsp;&nbsp; updated_at: { type: Date }  
+});    
+**var studentcourse** = new Schema({    
+    &nbsp;&nbsp;&nbsp;&nbsp; email_id: {type: String, required: true, unique: true},    
+    &nbsp;&nbsp;&nbsp;&nbsp; course_name: {type: String, required: true},    
+    &nbsp;&nbsp;&nbsp;&nbsp; codeword: {type: String},    
+    &nbsp;&nbsp;&nbsp;&nbsp; isRevealed: {type: Boolean, default: false}    
 });  
 
