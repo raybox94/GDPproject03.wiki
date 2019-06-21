@@ -87,3 +87,7 @@ The password of every user will be encrypted before storing it to the database. 
     &nbsp;&nbsp;    updated_at: '2019-06-15T02:00:00'  
     &nbsp;}  
 ]  
+
+## Data Scheme
+
+We are using NOSQl database below is sample data schema.
