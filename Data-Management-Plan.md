@@ -11,6 +11,8 @@ User Details: email_id, first_name, last_name, password, role, is_active, last_l
 
 ## Data Security
 
+The password of every user will be encrypted before storing it to the database. For encryption, we are planning to use Bcrypt which is a password hashing function. Bcrypt is based on blowfish cipher.
+
 ## Sample Documents
 
 ### User document
