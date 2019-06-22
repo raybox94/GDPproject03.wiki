@@ -11,6 +11,8 @@ Below are the documents and the fields we are planning to use in the database:
 **Course Details:** course_name, start_date, end_date, codewordset_name, pre_survey_url, post_survey_url, created_at, updated_at   
 **StudentCourse Details:** email_id, course_name, codeword_name, is_revealed    
 **Codeword Details:**  codewordset, codeword, is_active: boolean
+**Codewordset Details:** codewordset_name, created_by, is_admin, is_locked, created_at, updated_at
+
 
 
 ## Data Security
