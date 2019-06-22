@@ -214,4 +214,17 @@ We are using a NoSQL database below is sample data schema.
     &nbsp;&nbsp;&nbsp;&nbsp; is_assigned: {type: Boolean, default: false}    
 });    
 
+**var codewordset** = new Schema({    
+    &nbsp;&nbsp;&nbsp;&nbsp; codewordset: {type: String,  
+ required: true},  
+    &nbsp;&nbsp;&nbsp;&nbsp; createdBy: {type: String},    
+    &nbsp;&nbsp;&nbsp;&nbsp; is_admin: {type: Boolean, default: false},  
+    &nbsp;&nbsp;&nbsp;&nbsp; is_locked: {type: Boolean,  
+default: false},   
+    &nbsp;&nbsp;&nbsp;&nbsp; created_at: {type: Date, default:  
+ Date.now},  
+    &nbsp;&nbsp;&nbsp;&nbsp; updated_at: {type: Date}  
+});  
+
+
 
