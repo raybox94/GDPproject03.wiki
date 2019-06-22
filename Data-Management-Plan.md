@@ -18,6 +18,7 @@ Below are the documents and the fields we are planning to use in the database:
 1. The password of every user will be encrypted before storing it to the database. For encryption, we are planning to use Bcrypt which is a password hashing function. Bcrypt is based on blowfish cipher.
 2. Email verification will be done while creating an account, before storing details in the database.
 3. User and codeword information will be stored in a database securely.
+4. Admin and Instructor won't be able to see the codeword of the student.
 
 ## Sample Documents
 
