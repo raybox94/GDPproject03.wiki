@@ -15,7 +15,9 @@ Below are the documents and the fields we are planning to use in the database:
 
 ## Data Security
 
-The password of every user will be encrypted before storing it to the database. For encryption, we are planning to use Bcrypt which is a password hashing function. Bcrypt is based on blowfish cipher.
+1. The password of every user will be encrypted before storing it to the database. For encryption, we are planning to use Bcrypt which is a password hashing function. Bcrypt is based on blowfish cipher.
+2. Email verification will be done while creating an account, before storing details in the database.
+3. User and codeword information will be stored in a database securely.
 
 ## Sample Documents
 
