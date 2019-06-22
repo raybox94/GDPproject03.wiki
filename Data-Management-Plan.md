@@ -10,7 +10,7 @@ Below are the documents and the fields we are planning to use in the database:
 **User Details:** email_id, first_name, last_name, password, role, is_active, last_login,created_at, updated_at  
 **Course Details:** course_name, start_date, end_date, codewordset_name, pre_survey_url, post_survey_url, created_at, updated_at   
 **StudentCourse Details:** email_id, course_name, codeword_name, is_revealed    
-**Codeword Details:**  codewordset, codeword, is_active: boolean
+**Codeword Details:**  codewordset, codeword, is_active: boolean  
 **Codewordset Details:** codewordset_name, created_by, is_admin, is_locked, created_at, updated_at
 
 
@@ -158,8 +158,36 @@ The password of every user will be encrypted before storing it to the database. 
     }  
 ]  
 
+### Codewordset
 
-
+[  
+    &nbsp;{  
+    &nbsp;&nbsp;    codewordset:'Large set',  
+    &nbsp;&nbsp;    createdBy:'S533943@nwmissouri.edu',  
+    &nbsp;&nbsp;    is_admin: true,  
+    &nbsp;&nbsp;    is_locked: true,  
+    &nbsp;&nbsp;    created_at:'2019-06-15T02:00:00',  
+    &nbsp;&nbsp;    updated_at:'2019-06-15T02:00:00'  
+    &nbsp;},  
+    &nbsp;{  
+    &nbsp;&nbsp;    codewordset:'Small set',  
+    &nbsp;&nbsp;    createdBy:'S533943@nwmissouri.edu',  
+    &nbsp;&nbsp;    is_admin: true,  
+    &nbsp;&nbsp;    is_locked: true,  
+    &nbsp;&nbsp;   created_at:'2019-06-15T02:00:00',  
+    &nbsp;&nbsp;    updated_at:'2019-06-15T02:00:00'  
+    &nbsp;},  
+    &nbsp;{  
+    &nbsp;&nbsp;    codewordset:'Adb set',    
+    &nbsp;&nbsp;    createdBy:'admin',  
+    &nbsp;&nbsp;    is_admin: false,  
+    &nbsp;&nbsp;    is_locked: false,  
+    &nbsp;&nbsp;    created_at:'2019-06-15T02:00:00',  
+    &nbsp;&nbsp;    updated_at:'2019-06-15T02:00:00'  
+    &nbsp;}  
+]  
+  
+  
 ## Data Scheme
 
 We are using a NoSQL database below is sample data schema.
