@@ -192,6 +192,18 @@ Below are the documents and the fields we are planning to use in the database:
 
 We are using a NoSQL database below is sample data schema.
 
+**var user** = new Schema({
+&nbsp;&nbsp;&nbsp;&nbsp; email_id: {type: String, required: true, unique: true},
+&nbsp;&nbsp;&nbsp;&nbsp; first_name: {type: String},
+&nbsp;&nbsp;&nbsp;&nbsp; last_name: {type: String},
+&nbsp;&nbsp;&nbsp;&nbsp; password: {type: String, required: true},
+&nbsp;&nbsp;&nbsp;&nbsp; role: {type: String, reruired: true},
+&nbsp;&nbsp;&nbsp;&nbsp; isActive: {type: Boolean, default: true},
+&nbsp;&nbsp;&nbsp;&nbsp; last_login: {type: Date},
+&nbsp;&nbsp;&nbsp;&nbsp; created_at: {type: Date, default: Date.now},
+&nbsp;&nbsp;&nbsp;&nbsp; updated_at: {type: Date}
+});
+
 **var course** = new Schema({  
     &nbsp;&nbsp;&nbsp;&nbsp; course_name: { type: String, required: true },  
     &nbsp;&nbsp;&nbsp;&nbsp; start_date: { type: Date },  
