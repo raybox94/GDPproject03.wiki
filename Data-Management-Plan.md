@@ -13,8 +13,6 @@ Below are the documents and the fields we are planning to use in the database:
 **Codeword Details:**  codewordset, codeword, is_active: boolean  
 **Codewordset Details:** codewordset_name, created_by, is_admin, is_locked, created_at, updated_at
 
-
-
 ## Data Security
 
 The password of every user will be encrypted before storing it to the database. For encryption, we are planning to use Bcrypt which is a password hashing function. Bcrypt is based on blowfish cipher.
@@ -95,67 +93,66 @@ The password of every user will be encrypted before storing it to the database. 
 
 ### StudentCourse
 [   
-    {   
-        email_id: 'S533987@nwmissouri.edu',  
-        course_name: 'GDP I',  
-        codeword: 'Bearcat',  
-        isRevealed: true   
-    },    
-    {  
-        email_id: 'S533987@nwmissouri.edu',  
-        course_name: 'Data Visualization',  
-        codeword: 'Elephant',  
-        isRevealed: false   
-    }    
+  &nbsp;  {   
+        &nbsp;&nbsp; email_id: 'S533987@nwmissouri.edu',  
+        &nbsp;&nbsp; course_name: 'GDP I',  
+        &nbsp;&nbsp; codeword: 'Bearcat',  
+        &nbsp;&nbsp; isRevealed: true   
+   &nbsp; },    
+    &nbsp;{  
+       &nbsp;&nbsp; email_id: 'S533987@nwmissouri.edu',  
+       &nbsp;&nbsp; course_name: 'Data Visualization',  
+       &nbsp;&nbsp; codeword: 'Elephant',  
+       &nbsp;&nbsp; isRevealed: false   
+   &nbsp; }    
 ]  
 ### codeword  
 [  
-   
-    {  
-        codewordset:'Large set',  
-        codeword:   'Apple',  
-        is_assigned: true  
-    },  
-    {  
-        codewordset:'Large set',  
-        codeword: 'Bearcat',  
-        is_assigned: true  
-    },  
-    {  
-        codewordset:'Large set',  
-        codeword: 'Cow',  
-        is_assigned: false  
-    },  
-    {  
-        codewordset:'Small set',  
-        codeword: 'Donkey',  
-        is_assigned: true  
-    },  
-    {  
-        codewordset:'Small set',  
-        codeword: 'Elephant',  
-        is_assigned: true  
-    },  
-    {  
-        codewordset:'Small set',  
-        codeword:  'Fish',  
-        is_assigned: false  
-    },  
-    {  
-        codewordset:'Adb set',  
-        codeword: 'Giraffe',  
-        is_assigned: false  
-    },  
-    {  
-        codewordset:'Adb set',  
-        codeword: 'Horse',  
-        is_assigned: false  
-    },  
-    {  
-        codewordset:'Adb set',  
-        codeword: 'Ibis',  
-        is_assigned: false  
-    }  
+   &nbsp; {  
+        &nbsp;&nbsp; codewordset:'Large set',  
+       &nbsp;&nbsp; codeword:   'Apple',  
+       &nbsp;&nbsp; is_assigned: true  
+   &nbsp; },  
+    &nbsp; {  
+       &nbsp;&nbsp; codewordset:'Large set',  
+       &nbsp;&nbsp; codeword: 'Bearcat',  
+       &nbsp;&nbsp; is_assigned: true  
+   &nbsp; },  
+   &nbsp; {  
+      &nbsp;&nbsp;  codewordset:'Large set',  
+       &nbsp;&nbsp; codeword: 'Cow',  
+       &nbsp;&nbsp; is_assigned: false  
+   &nbsp; },  
+   &nbsp; {  
+       &nbsp;&nbsp; codewordset:'Small set',  
+       &nbsp;&nbsp; codeword: 'Donkey',  
+       &nbsp;&nbsp; is_assigned: true  
+   &nbsp; },  
+   &nbsp; {  
+       &nbsp;&nbsp; codewordset:'Small set',  
+       &nbsp;&nbsp; codeword: 'Elephant',  
+       &nbsp;&nbsp; is_assigned: true  
+   &nbsp; },  
+    &nbsp; {  
+       &nbsp;&nbsp; codewordset:'Small set',  
+       &nbsp;&nbsp; codeword:  'Fish',  
+       &nbsp;&nbsp; is_assigned: false  
+   &nbsp; },  
+   &nbsp; {  
+       &nbsp;&nbsp; codewordset:'Adb set',  
+       &nbsp;&nbsp; codeword: 'Giraffe',  
+       &nbsp;&nbsp; is_assigned: false  
+   &nbsp; },  
+   &nbsp; {  
+       &nbsp;&nbsp; codewordset:'Adb set',  
+       &nbsp;&nbsp; codeword: 'Horse',  
+       &nbsp;&nbsp; is_assigned: false  
+   &nbsp; },  
+   &nbsp; {  
+       &nbsp;&nbsp; codewordset:'Adb set',  
+       &nbsp;&nbsp; codeword: 'Ibis',  
+       &nbsp;&nbsp; is_assigned: false  
+   &nbsp; }  
 ]  
 
 ### Codewordset
@@ -215,14 +212,11 @@ We are using a NoSQL database below is sample data schema.
 });    
 
 **var codewordset** = new Schema({    
-    &nbsp;&nbsp;&nbsp;&nbsp; codewordset: {type: String,  
- required: true},  
+    &nbsp;&nbsp;&nbsp;&nbsp; codewordset: {type: String, required: true},  
     &nbsp;&nbsp;&nbsp;&nbsp; createdBy: {type: String},    
     &nbsp;&nbsp;&nbsp;&nbsp; is_admin: {type: Boolean, default: false},  
-    &nbsp;&nbsp;&nbsp;&nbsp; is_locked: {type: Boolean,  
-default: false},   
-    &nbsp;&nbsp;&nbsp;&nbsp; created_at: {type: Date, default:  
- Date.now},  
+    &nbsp;&nbsp;&nbsp;&nbsp; is_locked: {type: Boolean, default: false},   
+    &nbsp;&nbsp;&nbsp;&nbsp; created_at: {type: Date, default: Date.now},  
     &nbsp;&nbsp;&nbsp;&nbsp; updated_at: {type: Date}  
 });  
 
