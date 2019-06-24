@@ -31,6 +31,13 @@
 1. The application makes use of the different modules and components which can be used in multiple pages.
 2. The application makes use of common functions which can be used in the multiple controllers in the backend.
 
+## Stability:
+
+1. The application should perform consistently without unpredicted failures.
+2. In case of a failure, the application should generate error log files. 
+3. All the predicted error should be handled properly with helpful error messages.
+4. The application display should not crash in any screen resolution.
+
 ## Accuracy:
 
 1. All the data must be stored, retrieved or modified accurately
