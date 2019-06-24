@@ -38,7 +38,7 @@ Functional requirements define the functions of the system or its components whe
 |6.2     |The system SHALL default the course duration to 4 months from the current date|  |  |
 |6.3     |The system SHALL allow the instructor to provide course name while creating the course|  |  |
 |6.4     |The system SHALL allow the instructor to change the course duration while creating the course|   |   |
-|6.5     |The system SHALL allow the instructor to provide a list of students through excel file|    |      |
+|6.5     |The system SHALL allow the instructor to provide a list of students through a file preferably CSV |    |      |
 |6.6     |The system SHALL allow the instructor to select a code word set|     |                 |
 |6.7     |The system SHALL allow the instructor to view all the courses created|           |        |
 |6.8     |The system SHALL allow the instructor to delete a particular course| |   |
