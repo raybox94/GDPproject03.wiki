@@ -55,5 +55,5 @@ Functional requirements define the functions of the system or its components whe
 |7.2|The system MAY automatically generate codeword set for an instructor using API|     |    |
 |7.3|The system MAY display password strength in real time while the user is registering|    |          |
 |7.4|The system MAY send an email of the codeword to student once he revealed the codeword| |  |     
-|7.5|The system SHALL check whether the codewords match by more than two letters| |  |
+|7.5|The system SHALL check whether the codewords match by more than three letters| |  |
 
