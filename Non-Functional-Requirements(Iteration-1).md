@@ -24,6 +24,9 @@
 ## Backup and Recovery:  
 1. The system should maintain a backup of entire data all the time.
 2. In case of failure, the system should restore to the most recent backup.
+3. Backups should be taken daily.
+4. Backups should be taken at the time of the day when the system is least active.
+5. In case of data corruption or failure, recovery should be done quickly ranging from seconds to a few minutes.
 
 
 ## Performance:
