@@ -22,7 +22,7 @@ Functional requirements define the functions of the system or its components whe
 |3.2     |The system SHALL ask the user to enter the email that he registered with during sign-up| | | 
 |3.3     |The system SHALL send an email to the user with a link to change the password | | |
 |3.4     |The system SHALL provide an error message if the email entered by the user is not in the database| | |
-|3.5     |The system SHALL allow the user to login with his username and new password| | |
+|3.5     |The system SHALL allow the user to login with the username and new password| | |
 |4.      |**Student functional requirements** | | |
 |4.1     |The system SHALL display the courses registered. |  | |
 |4.2     |The system SHALL allow the students to reveal the codeword.| | |
