@@ -21,6 +21,11 @@
 2. The system should be able to allow multiple users to register at the same time.
 3. Storage capacity in the system should increase as users increases.
 
+## Backup and Recovery:  
+1. The system should maintain a backup of entire data all the time.
+2. In case of failure, the system should restore to the most recent backup.
+
+
 ## Performance:
 
 1. The application shall be easy to use by all users.
