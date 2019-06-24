@@ -26,6 +26,11 @@
 1. The application shall be easy to use by all users.
 2. The application shall handle multiple requests without affecting performance.
 
+## Code Re-Usability:
+
+1. The application makes use of the different modules and components which can be used in multiple pages.
+2. The application makes use of common functions which can be used in the multiple controllers in the backend.
+
 ## Mobility:
 
 1. The application should work on all the device(desktop and mobile)
