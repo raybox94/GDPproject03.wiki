@@ -58,5 +58,6 @@ Functional requirements define the functions of the system or its components whe
 |7.1|The system MAY encrypt the code word while storing in database|   |    |
 |7.2|The system MAY automatically generate codeword set for an instructor using API|     |    |
 |7.3|The system MAY display password strength in real time while the user is registering|    |          |
-|7.4|The system MAY send an email of the codeword to students once they reveal the codeword| |  |     
+|7.4|The system MAY send an email of the codeword to students once they reveal the codeword| |  |
+|7.5|The system MAY allow the instructor to share the codewords set with another instructor |         |      |     
 
