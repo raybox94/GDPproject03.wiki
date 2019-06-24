@@ -35,3 +35,4 @@
 
 1. The application should work on all the device(desktop and mobile)
 2. The application should work properly on all the operating conditions such as various screen sizes of mobile/desktop or on various platforms like Windows/Linux.
+3. The application should be accessible from any location
