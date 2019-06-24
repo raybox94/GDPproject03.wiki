@@ -49,7 +49,7 @@ Functional requirements define the functions of the system or its components whe
 |6.13    |The system SHALL allow the instructor to add/delete/update the student in a particular course| | |
 |6.14    |The system SHALL allow the instructor to upload a codeword set through a file preferably CSV  | | |
 |6.15    |The system SHALL allow the instructor to view a particular codeword set | | |
-|6.16    |The system SHALL allow the instructor to add/delete/update a particular codeword in the codeword set before the code word set is locked| | |
+|6.16    |The system SHALL allow the instructor to add/delete/update a particular codeword in the codeword set until the code words are assigned to students| | |
 |6.17    |The system SHALL allow the instructor to assign the codewords randomly and anonymously to the students in the course| | |
 |**7.**|**Additional functional requirements**|            |                              |
 |7.1|The system MAY encrypt the code word while storing in database|   |    |
