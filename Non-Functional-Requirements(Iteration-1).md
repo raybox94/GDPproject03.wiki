@@ -25,3 +25,8 @@
 
 1. The application shall be easy to use by all users.
 2. The application shall handle multiple requests without affecting performance.
+
+## Mobility:
+
+1. The application should work on all the device(desktop and mobile)
+2. The application should work properly on all the operating conditions such as various screen sizes of mobile/desktop or on various platforms like Windows/Linux.
