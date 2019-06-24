@@ -13,3 +13,10 @@
 1. The application should work functions every time without fail.
 2. The application should allow only authorized person to access sensitive data.
 3. The application needs to display codeword always once it has revealed by the student.
+
+
+## Capacity and scalability:
+
+1. All data need to be stored effectively.
+2. The system should be able to allow multiple users to register at the same time.
+3. Storage capacity in the system should increase as users increases.
