@@ -30,7 +30,7 @@
 
 ## Privacy:  
 1. Users will be able to see and edit only the data that their role requires them to.
-2. The users SHALL NOT MODIFY email ids.
+2. The users shall not modify email ids.
 
 ## Performance:
 
