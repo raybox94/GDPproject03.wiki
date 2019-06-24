@@ -28,6 +28,7 @@ Functional requirements define the functions of the system or its components whe
 |4.2     |The system SHALL allow the students to reveal the codeword.| | |
 |4.3     |The system SHOULD allow the students to filter the courses based on active/inactive.| | |
 |4.4     |The system SHALL disable reveal the codeword button for the codewords already revealed. | | |
+|4.5     |The system SHOULD allow students to copy the word by providing a button beside the code word. | | | 
 |**5.**      |**Admin functional requirements**| | |
 |5.1     |The system SHALL allow admin to add/delete/update the users(instructors and students)|  | |
 |5.2     |System SHALL allow admin to give instructor permission | | |
@@ -51,12 +52,11 @@ Functional requirements define the functions of the system or its components whe
 |6.15    |The system SHALL allow the instructor to view a particular codeword set | | |
 |6.16    |The system SHALL allow the instructor to add/delete/update a particular codeword in the codeword set until the code words are assigned to students| | |
 |6.17    |The system SHALL allow the instructor to assign the codewords randomly and anonymously to the students in the course| | |
+|6.18|The system SHALL check whether the codewords match by more than three letters| |  |
+|6.19|The system SHOULD check whether the  codeword is a minimum of five letters| |  |
 |**7.**|**Additional functional requirements**|            |                              |
 |7.1|The system MAY encrypt the code word while storing in database|   |    |
 |7.2|The system MAY automatically generate codeword set for an instructor using API|     |    |
 |7.3|The system MAY display password strength in real time while the user is registering|    |          |
 |7.4|The system MAY send an email of the codeword to students once they reveal the codeword| |  |     
-|7.5|The system SHALL check whether the codewords match by more than three letters| |  |
-|7.6|The system SHOULD check whether the  codeword is a minimum of five letters| |  |
-|7.7|The system SHOULD allow students to copy the word by providing a button beside the code word.  
 
