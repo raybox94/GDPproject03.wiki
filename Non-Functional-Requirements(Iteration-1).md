@@ -31,6 +31,13 @@
 1. The application makes use of the different modules and components which can be used in multiple pages.
 2. The application makes use of common functions which can be used in the multiple controllers in the backend.
 
+##Accuracy:
+
+1. All the data must be stored, retrieved or modified accurately
+2. Emails entered are checked as per the format in the system.
+3. All mandatory fields are checked before they are submitted.
+
+
 ## Mobility:
 
 1. The application should work on all the device(desktop and mobile)
