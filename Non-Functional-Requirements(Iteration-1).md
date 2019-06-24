@@ -29,7 +29,8 @@
 5. In case of data corruption or failure, recovery should be done quickly ranging from seconds to a few minutes.
 
 ## Privacy:  
-1. Users will be able to see and edit only the data that their role requires them to. 
+1. Users will be able to see and edit only the data that their role requires them to.
+2. The users SHALL NOT MODIFY email ids.
 
 ## Performance:
 
