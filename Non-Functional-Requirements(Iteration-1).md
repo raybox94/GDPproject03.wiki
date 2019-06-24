@@ -20,3 +20,8 @@
 1. All data need to be stored effectively.
 2. The system should be able to allow multiple users to register at the same time.
 3. Storage capacity in the system should increase as users increases.
+
+## Performance:
+
+1. The application shall be easy to use by all users.
+2. The application shall handle multiple requests without affecting performance.
