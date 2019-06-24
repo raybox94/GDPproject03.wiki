@@ -48,12 +48,13 @@ Functional requirements define the functions of the system or its components whe
 |6.11    |The system SHALL display the number of students who have already revealed the codeword in a particular course| | |
 |6.12    |The system SHALL allow the instructor to view the students in a particular course| | |
 |6.13    |The system SHALL allow the instructor to add/delete/update the student in a particular course| | |
-|6.14    |The system SHALL allow the instructor to upload a codeword set through a file preferably CSV  | | |
-|6.15    |The system SHALL allow the instructor to view a particular codeword set | | |
-|6.16    |The system SHALL allow the instructor to add/delete/update a particular codeword in the codeword set until the code words are assigned to students| | |
-|6.17    |The system SHALL allow the instructor to assign the codewords randomly and anonymously to the students in the course| | |
-|6.18|The system SHALL check whether the codewords match by more than three letters| |  |
-|6.19|The system SHOULD check whether the  codeword is a minimum of five letters| |  |
+|6.14    |The system SHALL NOT allow the instructor to edit student email id|   |   |
+|6.15    |The system SHALL allow the instructor to upload a codeword set through a file preferably CSV  | | |
+|6.16    |The system SHALL allow the instructor to view a particular codeword set | | |
+|6.17    |The system SHALL allow the instructor to add/delete/update a particular codeword in the codeword set until the code words are assigned to students| | |
+|6.18    |The system SHALL allow the instructor to assign the codewords randomly and anonymously to the students in the course| | |
+|6.19|The system SHALL check whether the codewords match by more than three letters| |  |
+|6.20|The system SHOULD check whether the  codeword is a minimum of five letters| |  |
 |**7.**|**Additional functional requirements**|            |                              |
 |7.1|The system MAY encrypt the code word while storing in database|   |    |
 |7.2|The system MAY automatically generate codeword set for an instructor using API|     |    |
