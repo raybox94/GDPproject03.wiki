@@ -7,3 +7,9 @@
 3. The system shall encrypt the password while storing in database.
 4. The only valid user should able to view their personal information.
 5. Admin and Instructor won't be able to see the codeword of the student.
+
+## Availability:
+
+1. The application should work functions every time without fail.
+2. The application should allow only authorized person to access sensitive data.
+3. The application needs to display codeword always once it has revealed by the student.
