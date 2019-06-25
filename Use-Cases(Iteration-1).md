@@ -172,7 +172,7 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 7. Redirecting to the homepage. (FR 2.4)
 
 ##### Remove student Use Case Diagram
-![](https://github.com/raybox94/GDPproject03/blob/master/usecase/updated_removestudent_usecase.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update_remove_student_usecase.PNG)
 
 ### ********Use Case 11********
 ***
