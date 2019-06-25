@@ -361,4 +361,4 @@ b. If the user clicks on the decline button, the system will redirects the user 
 4. The instructor clicks the confirm button which reflects the new changes (FR 6.13)  
 
 ##### Update student in a course Use Case Diagram
-![](https://github.com/raybox94/GDPproject03/blob/master/usecase/UpdateStudent.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update%20%20modify%20student%20-20.PNG)
