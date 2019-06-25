@@ -231,7 +231,7 @@ If Instructor cancels it redirects to the home page.
 5. The instructor clicks the confirm button which reflects the new changes (FR 6.16)  
   
 ##### Add code word to a code word set Use Case Diagram  
-![](https://github.com/raybox94/GDPproject03/blob/master/usecase/AddCodeWord.PNG)  
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update%20%20Code%20word%20add%20-%2013.PNG)  
 
  ### Use Case 14
 ***  
