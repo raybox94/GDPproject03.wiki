@@ -263,7 +263,9 @@ If Instructor cancels it redirects to the home page.
 3. Search for a particular codeword. (FR 6.16)
 4. Click on the preferred update option. (FR 6.16)
 5. Modifying the codeword. (FR 6.16)
-5. Confirming to update the codeword. (FR 6.16)
+5. Confirming to update the codeword. (FR 6.16)    
+If confirmed the code word is updated.
+If canceled redirect to the same page.
 6. Codeword successfully updated. 
 7. Redirecting to the same page. (FR 2.4)
 
