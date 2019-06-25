@@ -270,7 +270,7 @@ If canceled redirect to the same page.
 7. Redirecting to the same page. (FR 2.4)
 
 ##### Update code word Use Case Diagram
-![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update_codeword_usecase.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update_codeword_usecase2.PNG)
  
 ### ********Use Case 16********
 ***
