@@ -172,7 +172,7 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 7. Redirecting to the homepage. (FR 2.4)
 
 ##### Remove student Use Case Diagram
-![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update_remove_student_usecase.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/updated_removestudent_usecase.PNG)
 
 ### ********Use Case 11********
 ***
@@ -299,7 +299,7 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 5. Admin clicks the cancel button if he wants to exit the add instructor and return to the homepage
 
 ##### Add instructor Use Case Diagram
-![](https://github.com/raybox94/GDPproject03/blob/master/usecase/Add_Instructor_usecase.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/Add_Instructor_usecase1.PNG)
 
 
 ### ********Use Case 18********
