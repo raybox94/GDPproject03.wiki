@@ -320,9 +320,9 @@ If canceled redirect to the same page.
 4. Click on remove instructor.
 5. He confirms to remove an instructor. 
 If confirmed the instructor is removed 
-If canceled it is redirected to the home page
+If canceled it is redirected to the same page
 6. Instructor successfully removed. 
-7. Redirect to Home page.
+7. Redirect to the same page.
 
 ##### Update code word Use Case Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update_codeword_usecase1.PNG)
