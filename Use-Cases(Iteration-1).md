@@ -135,7 +135,7 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 3. The instructor updates the selected date (FR 6.10)
 4. The instructor clicks the confirm button which reflects the new changes (FR 6.10)
 ##### Update Course Duration Diagram
-![](https://github.com/raybox94/GDPproject03/blob/master/usecase/CourseDurationUpdate.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update%20Edit%20course%20date%20-%208.PNG)
 
 ### Use Case 9
 ***
