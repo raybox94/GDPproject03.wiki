@@ -168,11 +168,12 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 3. Search for a particular student. (FR 6.12)  
 4. Click on remove student button. (FR 6.13)  
 5. Confirming to remove the student button. (FR 6.13) 
-6. A student successfully removed. 
-7. Redirecting to the homepage. (FR 2.4)
+If the Instructor confirms the student is successfully removed. 
+If Instructor cancels it redirects to the home page.
+7.  Redirecting to the homepage. (FR 2.4)
 
 ##### Remove student Use Case Diagram
-![](https://github.com/raybox94/GDPproject03/blob/master/usecase/updated_removestudent_usecase.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update_remove_student_usecase.PNG)
 
 ### ********Use Case 11********
 ***
