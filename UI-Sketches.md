@@ -36,8 +36,8 @@
 ### 12. Admin Home Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(349).png)
 
-### 13. Admin Student Page
-![](https://github.com/raybox94/GDPproject03/blob/master/design/admin_student_ui.png)
+### 13. Admin Manage User Page
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(350).png)
 
 ### 14. Admin Instructor Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/admin_instructor_list.png)
