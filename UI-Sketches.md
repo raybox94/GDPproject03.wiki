@@ -7,7 +7,7 @@
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/login_mobile_ui.png)
 
 ### 3. Signup Page web view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/signup_ui.png)
+![](https://github.com/raybox94/GDPproject03/blob/master/design/signup-ui.PNG)
 
 ### 4. Signup Page mobile view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/signup_mobile_ui.png)
