@@ -82,6 +82,9 @@
 ### 21.Add code word set  
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add_codeword_set.PNG)
 
+### 22.view default codeword set  
+![](https://github.com/raybox94/GDPproject03/blob/master/design/view_default_code_word_set.PNG)
+
 
 
 
