@@ -42,8 +42,8 @@
 ### 14. Admin Manage Codeword Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(353).png)
 
-### 15. Admin Course Page
-![](https://github.com/raybox94/GDPproject03/blob/master/design/admin_course_ui.png)
+### 15. Admin View Instructor Page
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(351).png)
 
 
 
