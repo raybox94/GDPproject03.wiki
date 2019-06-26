@@ -214,7 +214,7 @@ If Instructor cancels it redirects to the home page.
 7. If confirmation is not successfully Home Page is displayed(FR 2.4)
 
 ##### Use Case Login Diagram
-![](https://github.com/raybox94/GDPproject03/blob/master/usecase/remove_codeword_usecase.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update%20delete%20code%20word%20set%20%20-%2012.PNG)
 
 ### Use Case 13  
 ***  
