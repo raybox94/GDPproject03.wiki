@@ -34,7 +34,7 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 5. If user forgot the password there is a forgot password link for creating a new password(FR 2.6)
 
 ##### Use Case Login Diagram
-![](https://github.com/raybox94/GDPproject03/blob/master/usecase/login_usecase.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/login-2.PNG)
 
 ### ********Use Case 3********
 ***  
