@@ -363,3 +363,21 @@ b. If the user clicks on the decline button, the system will redirects the user 
 
 ##### Update student in a course Use Case Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update%20%20modify%20student%20-20.PNG)
+
+### Use Case 21
+***  
+**Title:** Assign codewords to the students in a particular course use case  
+**Story:** This use case presents how an Instructor can assign codewords to the students in a particular course  
+**Primary Actor:** Instructor  
+**Level:** User goal   
+**Scope:** System   
+**Normal Sequence:**  
+  
+1. The user logins to the home page.
+2. The user navigates to a particular course.
+3. The user clicks the assign button.
+4. The system will disable the assign button and ramdonly assign the codewords to the student in the course.
+5. The system will update the student codeword database and restrict the user to further edit the codeword set.  
+
+##### Update student in a course Use Case Diagram
+![]()
