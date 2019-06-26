@@ -76,6 +76,8 @@
 ### 19. Admin Create Codeword Set Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(355).png)
 
+### 20.Instructor Code word sets view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/code_word_set_view.PNG)
 
 
 
