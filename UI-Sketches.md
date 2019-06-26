@@ -94,6 +94,9 @@
 ### 25.Student Dashboard mobile view  
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(357).png)
 
+### 26.Admin Dashboard mobile view  
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(358).png)
+
 
 
 
