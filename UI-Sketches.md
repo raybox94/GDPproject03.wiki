@@ -22,6 +22,10 @@
 ### 7. Instructor Home Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/instructor_home_ui.png)
 
+### 8. Instructor Home page mobile view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/instructor%20dashboard%20mobile%20view.png)
+
+
 ### 8. Instructor-Course page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/instructor_course_home.png)
 
