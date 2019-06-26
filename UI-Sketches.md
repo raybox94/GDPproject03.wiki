@@ -48,6 +48,9 @@
 ### 16. Admin View Student Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(352).png)
 
+### 17. Admin View Codeword Page
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(354).png)
+
 
 
 
