@@ -350,6 +350,10 @@ a. If the user clicks on the accept button, the system will update the user role
 b. If the user clicks on the decline button, the system will redirects the user to the request page and send the 
    notification to the requestor.
 
+##### Approve/Reject instructors Use Case Diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update%20%20modify%20student%20-20.PNG)
+
+
 
 ### Use Case 20
 ***  
