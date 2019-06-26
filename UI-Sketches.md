@@ -15,8 +15,9 @@
 ### 5. Student Home Page web view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/Student%20dashboard.png)
 
-### 6. Student Home Page mobile view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/student_mobile_home_ui.png)
+### 6. Student reveal code word page
+![](https://github.com/raybox94/GDPproject03/blob/master/design/student%20reveal%20code%20word.png)
+
 
 ### 7. Instructor Home Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/instructor_home_ui.png)
