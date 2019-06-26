@@ -286,6 +286,10 @@ If canceled redirect to the same page.
 3. The user selects a particular codeword set on the codeword page. 
 4. The system redirects the user to the selected codeword set page.
 
+##### View code word set use case diagram
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update%20view%20code%20word%20set%20-%2016.PNG)
+ 
+
 ### Use Case 17
 ***
 **Title:** Adding an instructor account  
