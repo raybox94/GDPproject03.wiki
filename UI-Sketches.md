@@ -24,34 +24,37 @@
 ### 8. Instructor-Course page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/instructor_course_home.png)
 
-### 9. Add Course Page
+### 9. Instructor-course mobile Page
+![](https://github.com/raybox94/GDPproject03/blob/master/design/particular-course-mobile-ui.PNG)
+
+### 10. Add Course Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add_course.png)
 
-### 10. Add Codeword set Page
+### 11. Add Codeword set Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add_codeword_set_ui.png)
 
-### 11. View Codeword Page
+### 12. View Codeword Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/view_codeword_ui.png)
 
-### 12. Admin Home Page
+### 13. Admin Home Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(349).png)
 
-### 13. Admin Manage User Page
+### 14. Admin Manage User Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(350).png)
 
-### 14. Admin Manage Codeword Page
+### 15. Admin Manage Codeword Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(356).png)
 
-### 15. Admin View Instructor Page
+### 16. Admin View Instructor Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(351).png)
 
-### 16. Admin View Student Page
+### 17. Admin View Student Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(352).png)
 
-### 17. Admin View Codeword Page
+### 18. Admin View Codeword Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(354).png)
 
-### 18. Admin Create Codeword Set Page
+### 19. Admin Create Codeword Set Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(355).png)
 
 
