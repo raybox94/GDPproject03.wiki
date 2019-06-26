@@ -40,7 +40,7 @@
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(350).png)
 
 ### 14. Admin Manage Codeword Page
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(353).png)
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(356).png)
 
 ### 15. Admin View Instructor Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(351).png)
