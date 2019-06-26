@@ -4,7 +4,7 @@
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/login-ui.PNG)
 
 ### 2. Login Page mobile view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/login_mobile_ui.png)
+![](https://github.com/raybox94/GDPproject03/blob/master/design/login-mobile-ui.PNG)
 
 ### 3. Signup Page web view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/signup-ui.PNG)
