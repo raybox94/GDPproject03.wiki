@@ -35,8 +35,10 @@
 ### 11. Add Codeword set Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add_codeword_set_ui.png) 
 
-### 12. View Codeword Page
-![](https://github.com/raybox94/GDPproject03/blob/master/design/view_codeword_ui.png)
+
+### 12. View code word set mobile view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/view%20code%20word%20set%20mobile%20view.png)
+
 
 ### 13. Admin Home Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(349).png)
