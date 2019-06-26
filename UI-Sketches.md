@@ -25,12 +25,9 @@
 ### 8. Instructor Home page mobile view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/instructor%20dashboard%20mobile%20view.png)
 
+### 9. Instructor Add course mobile view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/add%20course%20mobile%20view.png)
 
-### 8. Instructor-Course page
-![](https://github.com/raybox94/GDPproject03/blob/master/design/instructor_course_home.png)
-
-### 9. Instructor-course mobile Page
-![](https://github.com/raybox94/GDPproject03/blob/master/design/particular-course-mobile-ui.PNG)
 
 ### 10. Add Course Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add_course.png)
