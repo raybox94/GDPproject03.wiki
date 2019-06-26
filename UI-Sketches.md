@@ -45,6 +45,9 @@
 ### 15. Admin View Instructor Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(351).png)
 
+### 16. Admin View Student Page
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(352).png)
+
 
 
 
