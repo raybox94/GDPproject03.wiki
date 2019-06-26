@@ -91,16 +91,16 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 **Level**: User goal  
 **Scope**: System  
 **Normal Sequence**:  
-1. The user login to the homepage.
-2. The user clicks the add course button on the home page.
+1. The user login to the homepage. (FR 2.1)    
+2. The user clicks the add course button on the home page. (FR 6.1)    
 3. The system asks the instructor to fills the course name, course duration, select codeword set from the dropdown, select 
-   the excel file with student list, the start survey URL(optional) and the end survey URL(optional).
+   the excel file with student list, the start survey URL(optional) and the end survey URL(optional). (FR 6.3,6.4,6.5,6.10)   
 5. The user clicks the create button and system will validate if codeword set name has been entered, any codeword set 
-   has been selected and the excel contains the student list in a correct format.  
+   has been selected and the excel contains the student list in a correct format. (FR 6.15)   
 	a. If validation fails, the system will display the error message.  
 	b. If validation is successful, the system will insert the course data into the database and redirects the 
            instructor to the home page.  
-6. The user clicks the cancel button to exit the ADD course form and get back to the home page.
+6. The user clicks the cancel button to exit the ADD course form and get back to the home page. (FR 6.17)  
 
 ##### Add course use case diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update%20add%20course%20-%206.PNG)
@@ -146,12 +146,12 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 **Level:** User goal  
 **Scope:** System  
 **Normal Sequence:**
-1. The instructor selects a course to which he wants to add the student and click on the add button
-3. The system asks the Instructor to enter student name and E-mail Id 
-4. When the Instructor clicks on the save button the system will validate if the E-mail Id is in the correct format,  any name has been entered
+1. The instructor selects a course to which he wants to add the student and click on the add button (FR 6.13)  
+2. The system asks the Instructor to enter student name and E-mail Id(FR 6.13)   
+3. When the Instructor clicks on the save button the system will validate if the E-mail Id is in the correct format,  any name has been entered(FR 6.13)   
 	If the validations fail,  the system will display an error message
 	If the validations are successful, the system will insert the student to a particular course database and redirects to the courses page 
-5. Instructor clicks the cancel button if he wants to exit the ADD student form and get back to the home page.
+4. Instructor clicks the cancel button if he wants to exit the ADD student form and get back to the home page. (FR 6.13)   
 ##### Add a student to a particular course use case Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/Add_student_to_particular_course_usecase.PNG)
 
@@ -184,16 +184,16 @@ If Instructor cancels it redirects to the home page.
 **Level**: User goal  
 **Scope**: System  
 **Normal Sequence**:
-1. The user login to the homepage.
-2. The user navigates to the codeword page. 
-3. The user clicks the Add Codeword Set button on the Codeword page. 
-4. The system asks the user to enter the codeword set name and upload an excel file containing the codeword set.
+1. The user login to the homepage. (FR 2.1)   
+2. The user navigates to the codeword page. (FR 6.6)   
+3. The user clicks the Add Codeword Set button on the Codeword page. (FR 6.17)   
+4. The system asks the user to enter the codeword set name and upload a  file containing the codeword set. (FR 6.15)  
 5. User clicks the create button and system will validate if the user has entered the codeword set name and the excel file 
-   contains unique code words in a correct format.  
+   contains unique code words in a correct format. (FR 6.17)   
 	a. If the validation is successful, the system will insert the codeword set in the database and redirect the user 
            to the Codeword set page.  
 	b. If the validation fails, the system will display the error message.
-4. User clicks the cancel button to exit the ADD codeword set form and get back to the codeword page.
+4. User clicks the cancel button to exit the ADD codeword set form and get back to the codeword page. (FR 6.17)   
 
 ##### Add codeword set Use Case Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update%20create%20code%20word%20set%20-%2011.PNG)
@@ -242,11 +242,11 @@ If Instructor cancels it redirects to the home page.
 **Level:** User goal    
 **Scope:** System    
 **Normal Sequence:**  
-1. User(Instructor/Admin) login to his home page  
-2. The user selects a particular codeword set  
-3. click on delete codeword button for a particular codeword set  
-4. User needs to confirm to delete the codeword  
-5. The codeword successfully deleted and redirects to the homepage  
+1. User(Instructor/Admin) login to his home page(FR 2.1)   
+2. The user selects a particular codeword set(FR 6.16 5.4)    
+3. click on delete codeword button for a particular codeword set(FR 6.13 5.4)   
+4. User needs to confirm to delete the codeword(FR 6.13 5.4)     
+5. The codeword successfully deleted and redirects to the homepage(FR 2.4)    
 ##### Remove codeword from a particular codeword set use case Diagram  
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/remove_codeword_from_codewordset_usecase.PNG)  
 
@@ -281,10 +281,10 @@ If canceled redirect to the same page.
 **Level**: User goal  
 **Scope**: System  
 **Normal Sequence**:  
-1. The user logins to the home page.
-2. The user navigates to the codeword page.
-3. The user selects a particular codeword set on the codeword page. 
-4. The system redirects the user to the selected codeword set page.
+1. The user logins to the home page. (FR 2.1)    
+2. The user navigates to the codeword page.(FR 6.16 5.4)    
+3. The user selects a particular codeword set on the codeword page.(FR 6.16 5.4)    
+4. The system redirects the user to the selected codeword set page.(FR 6.16 5.4)   
 
 ##### View code word set use case diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update%20view%20code%20word%20set%20-%2016.PNG)
@@ -298,13 +298,13 @@ If canceled redirect to the same page.
 **Level:** User goal  
 **Scope:** System  
 **Normal Sequence:**  
-1.Admin login to his home page   
-2.Admin clicks on add Instructor button   
-3. The system asks for the name and the E-mail Id of the instructor   
-4. The system validates if the Email Id is entered in the correct format and if the name is entered   
-        a. If the validation fails, an error message will be displayed and will be asked to enter the name and the Email Id  
-        b. If the validations are successful, the system will add the instructor and redirects to the homepage   
-5. Admin clicks the cancel button if he wants to exit the add instructor and return to the homepage    
+1.Admin login to his home page (FR 2.1)    
+2.Admin clicks on add Instructor button (FR 5.2)     
+3. The system asks for the name and the E-mail Id of the instructor (FR 1.1)    
+4. The system validates if the Email Id is entered in the correct format and if the name is entered  (FR 1.2)    
+a. If the validation fails, an error message will be displayed and will be asked to enter the name and the Email Id  
+b. If the validations are successful, the system will add the instructor and redirects to the homepage   
+5. Admin clicks the cancel button if he wants to exit the add instructor and return to the homepage (FR 5.2)       
 
 ##### Add instructor Use Case Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/Add_Instructor_usecase.PNG)
@@ -319,15 +319,15 @@ If canceled redirect to the same page.
 **Scope:** System    
 **Normal Sequence:**    
 
-1. Admin logins into the homepage. 
-2. He searches for a particular instructor. 
-3. He selects an instructor to remove. 
-4. Click on remove instructor.
-5. He confirms to remove an instructor. 
+1. Admin logins into the homepage. (FR 2.1)     
+2. He searches for a particular instructor. (FR 5.1)   
+3. He selects an instructor to remove. (FR 5.1)    
+4. Click on remove instructor. (FR 5.1)   
+5. He confirms to remove an instructor. (FR 5.1)   
 If confirmed the instructor is removed 
 If canceled it is redirected to the same page
-6. Instructor successfully removed. 
-7. Redirect to the same page.
+6. Instructor successfully removed. (FR 5.1)    
+7. Redirect to the same page. (FR 2.4)
 
 ##### Update code word Use Case Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update_codeword_usecase1.PNG)
@@ -341,14 +341,14 @@ If canceled it is redirected to the same page
 **Level**: User goal  
 **Scope**: System  
 **Normal Sequence**:  
-1. The user logins to the home page.
-2. The user navigates to the request page.
-3. The user selects a particular request from the list.
-4. The user clicks the accept button or decline button  
+1. The user logins to the home page. (FR 2.1)    
+2. The user navigates to the request page. (FR 2.4)        
+3. The user selects a particular request from the list. (FR 5.3)        
+4. The user clicks the accept button or decline button. (FR 5.3)             
 a. If the user clicks on the accept button, the system will update the user role as an instructor in the database and 
-   redirects the user to the request page.  
+   redirects the user to the request page. (FR 5.3)      
 b. If the user clicks on the decline button, the system will redirects the user to the request page and send the 
-   notification to the requestor.
+   notification to the requestor. (FR 5.3)    
 
 ##### Approve/Reject instructors Use Case Diagram
 ![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update%20%20modify%20student%20-20.PNG)
