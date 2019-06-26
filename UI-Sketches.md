@@ -39,8 +39,8 @@
 ### 13. Admin Manage User Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(350).png)
 
-### 14. Admin Instructor Page
-![](https://github.com/raybox94/GDPproject03/blob/master/design/admin_instructor_list.png)
+### 14. Admin Manage Codeword Page
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(353).png)
 
 ### 15. Admin Course Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/admin_course_ui.png)
