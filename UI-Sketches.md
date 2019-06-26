@@ -34,7 +34,7 @@
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/view_codeword_ui.png)
 
 ### 12. Admin Home Page
-![](https://github.com/raybox94/GDPproject03/blob/master/design/admin_home_ui.png)
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(349).png)
 
 ### 13. Admin Student Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/admin_student_ui.png)
