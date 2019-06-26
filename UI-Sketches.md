@@ -22,6 +22,21 @@
 ### 7. Instructor Home Page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/instructor_home_ui.png)
 
+### 7.1 Instructor dashboard  
+![](https://github.com/raybox94/GDPproject03/blob/master/design/Instructor_dashboard.PNG)
+
+### 7.2 Add course
+![](https://github.com/raybox94/GDPproject03/blob/master/design/Instructor_Add_course.PNG)
+
+### 7.3 Particulat course view  
+![](https://github.com/raybox94/GDPproject03/blob/master/design/Particular_course_view.PNG)
+
+### 7.4 Edit Course
+![](https://github.com/raybox94/GDPproject03/blob/master/design/edit_course.PNG)
+
+### 7.5 Add Student
+![](https://github.com/raybox94/GDPproject03/blob/master/design/Ad_student.PNG)
+
 ### 8. Instructor Home page mobile view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/instructor%20dashboard%20mobile%20view.png)
 
