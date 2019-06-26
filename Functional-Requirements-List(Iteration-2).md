@@ -31,7 +31,7 @@ Functional requirements define the functions of the system or its components whe
 |4.5     |The system SHOULD allow students to copy the word by providing a button beside the code word. |5 | | 
 |**5.**      |**Admin functional requirements**| | |
 |5.1     |The system SHALL allow admin to add/delete/update the users(instructors and students)|6,7,8,17,18  | |
-|5.2     |System SHALL allow admin to give instructor permission |17 | |
+|5.2     |System SHALL allow admin to give instructor permission |19 | |
 |5.3     |The system SHALL allow admin to give admin access to other users| | |
 |5.4     |The system SHALL allow admin to add/delete/update any codeword set|11,12,13 | |
 |**6.**|**Instructor functional requirement**|  |  |
@@ -39,9 +39,9 @@ Functional requirements define the functions of the system or its components whe
 |6.2     |The system SHALL default the course duration to 4 months from the current date| 8 |  |
 |6.3     |The system SHALL allow the instructor to provide course name while creating the course| 6 |  |
 |6.4     |The system SHALL allow the instructor to change the course duration while creating the course|8   |   |
-|6.5     |The system SHALL allow the instructor to provide a list of students through a file preferably CSV |6    |      |
+|6.5     |The system SHALL allow the instructor to provide a list of students through a file preferably CSV |9    |      |
 |6.6     |The system SHALL allow the instructor to select a code word set| 6    |                 |
-|6.7     |The system SHALL allow the instructor to view all the courses created|           |        |
+|6.7     |The system SHALL allow the instructor to view all the courses created|  6         |        |
 |6.8     |The system SHALL allow the instructor to delete a particular course|7 |   |
 |6.9     |The system SHALL allow the instructor to modify the course duration|  8  |   |
 |6.10    |The system SHALL allow the instructor to update the start and end survey|6 |  |
