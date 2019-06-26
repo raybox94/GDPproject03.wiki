@@ -15,94 +15,80 @@
 ### 5. Student Home Page web view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/Student%20dashboard.png)
 
-### 6. Student reveal code word page
+### 6. Student reveal code word page view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/student%20reveal%20code%20word.png)
 
 
-### 8 Instructor dashboard  
+### 7. Instructor dashboard  view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/Instructor_dashboard.PNG)
 
-### 9 Add course
+### 8. Add course view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/Instructor_Add_course.PNG)
 
-### 10 Particulat course view  
+### 9. Particulat course view  
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/Particular_course_view.PNG)
 
-### 11 Particular course mobile view
+### 10. Particular course mobile view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/particular-course-mobile-ui.PNG)
 
-### 12 Edit Course
+### 11. Edit Course view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/edit_course.PNG)
 
-### 13 Add Student
+### 12. Add Student view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/Ad_student.PNG)
 
-### 14 Instructor Home page mobile view
+### 13. Instructor Home page mobile view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/instructor%20dashboard%20mobile%20view.png)
 
-### 15 Instructor Add course mobile view
+### 14. Instructor Add course mobile view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add%20course%20mobile%20view.png)
 
-### 16 Add code word set mobile view 
+### 15. Add code word set mobile view 
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add%20code%20word%20set%20mobile%20view.png) 
 
 
-### 17. View code word set mobile view
+### 16. View code word set mobile view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/view%20code%20word%20set%20mobile%20view.png)
 
 
-### 18. Admin Home Page
+### 17. Admin Home Page view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(349).png)
 
-### 19. Admin Manage User Page
+### 18. Admin Manage User Page view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(350).png)
 
-### 20. Admin Manage Codeword Page
+### 19. Admin Manage Codeword Page view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(356).png)
 
-### 21. Admin View Instructor Page
+### 20. Admin View Instructor Page view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(351).png)
 
-### 22. Admin View Student Page
+### 21. Admin View Student Page view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(352).png)
 
-### 23. Admin View Codeword Page
+### 22. Admin View Codeword Page view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(354).png)
 
-### 24. Admin Create Codeword Set Page
+### 23. Admin Create Codeword Set Page view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(355).png)
 
-### 25.Instructor Code word sets view
+### 24.Instructor Code word sets view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/code_word_set_view.PNG)
 
-### 26.Add code word set  
+### 25.Add code word set view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add_codeword_set.PNG)
 
-### 27.view default codeword set  
+### 26.view default codeword set view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/view_default_code_word_set.PNG)
 
-### 28.View Instructor created codeword set  
+### 27.View Instructor created codeword set view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/view_instructor_code_word_set.PNG)
 
-### 29.Add code word  
+### 28.Add code word  view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add_codeword.PNG)
 
-### 30.Student Dashboard mobile view  
+### 29.Student Dashboard mobile view  
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(357).png)
 
-### 31.Admin Dashboard mobile view  
+### 30.Admin Dashboard mobile view  
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(358).png)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
