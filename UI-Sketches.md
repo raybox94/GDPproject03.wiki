@@ -13,7 +13,7 @@
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/sign-up-mobile-ui.PNG)
 
 ### 5. Student Home Page web view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/student_home_ui.png)
+![](https://github.com/raybox94/GDPproject03/blob/master/design/Student%20dashboard.png)
 
 ### 6. Student Home Page mobile view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/student_mobile_home_ui.png)
