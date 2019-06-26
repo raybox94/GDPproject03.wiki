@@ -103,7 +103,7 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 6. The user clicks the cancel button to exit the ADD course form and get back to the home page.
 
 ##### Add course use case diagram
-![](https://github.com/raybox94/GDPproject03/blob/master/usecase/AddCourse.png)
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/update%20add%20course%20-%206.PNG)
 
 ### ********Use Case 7********
 *** 
