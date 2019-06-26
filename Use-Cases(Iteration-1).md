@@ -121,7 +121,7 @@ Use case diagrams usually referred to as behavioral diagrams used to describe a 
 5. If confirmation is not success Home Page is displayed(FR 
 
 ##### Use Case Login Diagram
-![](https://github.com/raybox94/GDPproject03/blob/master/usecase/remove_course.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/usecase/removing-course-7.PNG)
 
 ### Use Case 8  
 ***  
