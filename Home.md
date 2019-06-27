@@ -14,6 +14,7 @@
 ### Meeting Minutes
 - [Client Meeting: June 13](https://github.com/raybox94/GDPproject03/wiki/Client-Meeting:-June-13)
 - [Client Meeting: June 20](https://github.com/raybox94/GDPproject03/wiki/Client-Meeting:-June-20)
+- [Client Meeting: June 27](https://github.com/raybox94/GDPproject03/wiki/Client-Meeting:-June-27)
 
 ### Test Plan
 - [Usability Testing](https://github.com/raybox94/GDPproject03/wiki/Usability-Testing)
