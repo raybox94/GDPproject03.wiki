@@ -35,12 +35,21 @@ Anuraag Naidu Sanakkayala
 12. Hard rules are those that must be followed. A code word set will not be uploaded until all the hard rules are met.
 13. Soft rules are those that appear as a warning. It is the choice of the instructor to modify code words to remove the warnings or continue without changing them. 
 14. Code word must have a minimum of 3 letters - Hard rule
-15. Code words with length 5 and above are totally accepted.
+15. Code words with length 5 and above are totally accepted - Hard rule
 16. Code words with 3 and 4 letters should throw a warning - Soft rule.
-17. Spaces are not allowed in code words - Hard rule
-18. Numbers and symbols are not allowed - Hard rule
+17. Two code words with three consecutive letter match should show a warning - Soft rule.
+18. Spaced, numbers and symbols are not allowed - Hard rule
 19. After validation, the report should display words after sorting
 20. Sorting should be done in order that words with errors or warnings are displayed in the top
+21. Name and email of the instructor are optional in student view of course.
+22. For students sort the courses based on end date such that earliest completing courses are displayed first.
+23. Add request instructor button in student dashboard.
+24. Admin should be able to purge inactive instructors. When an instructor is dropped, the code word sets of the instructor are also dropped.
+25. An account is said to be inactive if a user did not login in the past 5 years.
+26. A field should be added in manage instructors page of admin that displays last logged in timestamp.
+27. To drop an account, initially, a warning mail should be sent to the user. If the user did not respond, the account needs to be dropped.
+28. New admins can be added to the application but it should be through the back end, not through User Interface.
+
   
  
 
