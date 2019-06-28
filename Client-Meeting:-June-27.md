@@ -39,7 +39,7 @@ Anuraag Naidu Sanakkayala
 16. Code words with 3 and 4 letters should throw a warning - Soft rule.
 17. Spaces are not allowed in code words - Hard rule
 18. Numbers and symbols are not allowed - Hard rule
-19. After validation, the report should display words after sorting. 
+19. After validation, the report should display words after sorting
 20. Sorting should be done in order that words with errors or warnings are displayed in the top
   
  
