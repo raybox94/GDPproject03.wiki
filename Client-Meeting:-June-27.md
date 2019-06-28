@@ -2,17 +2,21 @@ Date: 06/27/2019
 Start time: 12:05 PM  
 End time: 12:35 PM  
 
+## Agenda
+1. Present UI sketches to the client based on current understanding.  
+2. Gather the additional features and corrections based on meeting with the client.  
+
 ## Participants
 
 ### Client
 Dr. Charles Hoot
 
 ### Team  
-Rahul Reddy Dayam  
-Abhinay Reddy Kaitha  
-Ankith Prakash  
-Rayaan Ahmed  
-Anuraag Naidu Sanakkayala  
+1. Rahul Reddy Dayam  
+2. Abhinay Reddy Kaitha  
+3. Ankith Prakash  
+4. Rayaan Ahmed  
+5. Anuraag Naidu Sanakkayala  
   
 ## What did not work well in the given prototype?  
 1. Logout session not maintained.  
