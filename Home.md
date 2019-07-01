@@ -10,6 +10,7 @@
 - [Non-functional Requirements](https://github.com/raybox94/GDPproject03/wiki/Non-Functional-Requirements(Iteration-1))
 - [UI Sketches](https://github.com/raybox94/GDPproject03/wiki/UI-Sketches)
 - [Data Management Plan](https://github.com/raybox94/GDPproject03/wiki/Data-Management-Plan)
+- [Usability Test Design](https://github.com/raybox94/GDPproject03/wiki/Usability-Test-Design)
 - [Usability Testing](https://github.com/raybox94/GDPproject03/wiki/Usability-Testing)
 
 ### Meeting Minutes
