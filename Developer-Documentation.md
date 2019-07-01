@@ -1,6 +1,6 @@
 **Project Title:** CODEWORD  
 **Team:** Group 03  
-**Summary:**  
+**Summary:** This application allows the student to view their code word and take a survey while allowing the instructor to assign code word and survey link to students. Admin is to grant permission to become an instructor.
 
 ***
 
