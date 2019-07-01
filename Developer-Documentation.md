@@ -5,6 +5,7 @@
 ***
 
 **Prerequisites:**  
+
 The following tools are prerequisites to run the application. These tools must be downloaded and installed.  
 
 - NodeJS
@@ -14,3 +15,18 @@ The following tools are prerequisites to run the application. These tools must b
 - Visual Studio Code
 - Git
 - Tortoise Git
+
+**Tools/Services:**
+
+The following are the tools and services to be used in the application.
+
+- NodeJs
+- MongoDB
+- Material UI Framework
+- ReactJS
+- Git
+- Tortoise Git
+- HTML
+- CSS
+- JavaScript
+- Node Mailer
