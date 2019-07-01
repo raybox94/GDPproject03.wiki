@@ -1,14 +1,14 @@
 # GDP Group 03
 
 ### Project Information
-- [Problem Statement(Draft 1)](https://github.com/raybox94/GDPproject03/wiki/Problem-Statement(Draft-1))
+- [Problem Statement](https://github.com/raybox94/GDPproject03/wiki/Problem-Statement(Draft-1))
 - [About the Developer](https://github.com/raybox94/GDPproject03/wiki/About-the-Developers)
 
 ### Design
-- [Use Cases(Iteration 2)](https://github.com/raybox94/GDPproject03/wiki/Use-Cases)
-- [Functional Requirements(Iteration 2)](https://github.com/raybox94/GDPproject03/wiki/Functional-Requirements-List(Iteration-2))
-- [Non-functional Requirements(Iteration 1)](https://github.com/raybox94/GDPproject03/wiki/Non-Functional-Requirements(Iteration-1))
-- [UI Sketches(Iteration 2)](https://github.com/raybox94/GDPproject03/wiki/UI-Sketches)
+- [Use Cases](https://github.com/raybox94/GDPproject03/wiki/Use-Cases)
+- [Functional Requirements](https://github.com/raybox94/GDPproject03/wiki/Functional-Requirements-List(Iteration-2))
+- [Non-functional Requirements](https://github.com/raybox94/GDPproject03/wiki/Non-Functional-Requirements(Iteration-1))
+- [UI Sketches](https://github.com/raybox94/GDPproject03/wiki/UI-Sketches)
 - [Data Management Plan](https://github.com/raybox94/GDPproject03/wiki/Data-Management-Plan)
 - [Usability Testing](https://github.com/raybox94/GDPproject03/wiki/Usability-Testing)
 
