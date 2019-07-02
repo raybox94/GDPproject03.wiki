@@ -310,5 +310,22 @@ Follow-up Questions:
 3. Is the update button visible to the user?      
 ___  
 
+**Task 6:** Add student view    
+Steps:    
+1. Click the course link on the home page.
+2. The instructor can select the add student link.
+3. The instructor needs to enter the student name.
+4. The instructor needs to enter the student Email Id.
+
+Success Criteria: 
+1. After clicking the add button, the student must be added to the database.
+ 
+
+Follow-up Questions:     
+1. Is the user able to enter text in the fields provided?     
+2. Are the text fields and buttons of proper size?    
+3. Is the add button visible to the user?      
+___  
+
 
 
