@@ -221,6 +221,36 @@ Follow-up Questions:
 
 ___       
 
+### Instructor
+**Task 1:** Login to Instructor Homepage    
+**Steps:**   
+1. Enter the username and password in the login page.      
+2. Click the Login button.     
+ 
+**Success Criteria:**     
+1. After the user login, the Instructor should view the Instructor Homepage.     
+
+**Follow-up questions:**    
+1. Is the user able to enter text in the fields provided?     
+2. Are the text fields and buttons of proper size?    
+3. Is the login button visible to the user?     
+___     
+
+**Task 2:** Reset Password    
+Steps:    
+1. Click forgot password link in the login page.     
+2. Enter a valid email in the field prompted.     
+3. Receives a mail with link to reset the password.     
+
+Success Criteria: 
+1. Instructor successfully resets the password.     
+2. The instructor receives a message "Password reset successfully.      
+
+Follow-up Questions:     
+1. Is the user able to locate reset password link?     
+2. Is the link visible clearly?      
+___      
+
 
 
 
