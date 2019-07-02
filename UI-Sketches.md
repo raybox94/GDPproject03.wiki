@@ -13,11 +13,10 @@
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/sign-up-mobile-ui.PNG)
 
 ### 5. Student Home Page web view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/Student%20dashboard.png)
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(366).png)
 
 ### 6. Student reveal code word page view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/student%20reveal%20code%20word.png)
-
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(367).png)
 
 ### 7. Instructor dashboard  view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(360).png)
@@ -86,9 +85,6 @@
 
 ### 28.Add code word  view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add_codeword.PNG)
-
-### 29.Student Dashboard view  
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(366).png)
 
 ### 30.Admin Dashboard mobile view  
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(358).png)
