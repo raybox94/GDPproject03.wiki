@@ -20,7 +20,7 @@
 
 
 ### 7. Instructor dashboard  view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/Instructor_dashboard.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(360).png)
 
 ### 8. Add course view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/Instructor_Add_course.PNG)
