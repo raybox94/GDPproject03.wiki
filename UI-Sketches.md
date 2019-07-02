@@ -81,7 +81,7 @@
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(370).png)
 
 ### 27.View Instructor created codeword set view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(364).png)
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(371).png)
 
 ### 28.Add code word  view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add_codeword.PNG)
@@ -91,4 +91,3 @@
 
 ### 31. Codeword report page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(365).png)
-
