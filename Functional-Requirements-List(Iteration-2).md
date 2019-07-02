@@ -28,7 +28,8 @@ Functional requirements define the functions of the system or its components whe
 |4.2     |The system SHALL allow the students to reveal the codeword.|5 | |
 |4.3     |The system SHOULD allow the students to filter the courses based on active/inactive.|5 | |
 |4.4     |The system SHALL disable reveal the codeword button for the codewords already revealed. |5 | |
-|4.5     |The system SHOULD allow students to copy the word by providing a button beside the code word. |5 | | 
+|4.5     |The system SHOULD allow students to copy the word by providing a button beside the code word. |5 | |
+|4.6     |The system SHALL allow the student to request for instructor privileges |5 | | 
 |**5.**      |**Admin functional requirements**| | |
 |5.1     |The system SHALL allow admin to add/delete/update the users(instructors and students)|6,7,8,17,18  | |
 |5.2     |System SHALL allow admin to give instructor permission |19 | |
