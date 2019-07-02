@@ -291,5 +291,24 @@ Follow-up Questions:
 ___   
 
 
+**Task 5:** Edit course view    
+Steps:    
+1. Click the course link on the home page.
+2. The instructor can select the edit course link.
+3. The instructor needs to enter the course name.
+4. The instructor needs to enter the duration of the course.
+5. The instructor needs to enter the start and end survey links.
+6. The instructor need to click the update button to edit course
+
+Success Criteria: 
+1. After clicking the update button, the course must be edited.
+ 
+
+Follow-up Questions:     
+1. Is the user able to enter text in the fields provided?     
+2. Are the text fields and buttons of proper size?    
+3. Is the update button visible to the user?      
+___  
+
 
 
