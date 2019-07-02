@@ -178,7 +178,7 @@ Follow-up Questions:
 2. Is the link visible clearly?      
 ___      
 
-**Task 2:** Reveal Codeword    
+**Task 3:** Reveal Codeword    
 Steps:     
 1. Click reveal codeword button in the student dashboard.      
 2. Codeword is revealed.     
@@ -193,7 +193,7 @@ Follow-up Questions:
 
 ___     
 
-**Task 3:** Copy Codeword      
+**Task 4:** Copy Codeword      
 Steps:    
 1. Click copy to clipboard button.     
 2. Codeword is copied.    
@@ -207,7 +207,7 @@ Follow-up Questions:
 
 ___    
 
-**Task 4:** Navigate to the survey links     
+**Task 5:** Navigate to the survey links     
 Steps:     
 1. Click on the survey links.    
 2. User is navigated to the survey link.     
