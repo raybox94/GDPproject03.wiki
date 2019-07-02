@@ -155,7 +155,7 @@ ___
 2. Click the Login button.     
  
 **Success Criteria:**     
-After logging in, the Student should view the Student Homepage.     
+1. After logging in, the Student should view the Student Homepage.     
 
 **Follow-up questions:**    
 1. Is the user able to enter text in the fields provided?     
