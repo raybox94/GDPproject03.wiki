@@ -88,10 +88,62 @@ ___
 2. Is the transition to Instructors page smooth?    
 3. Are the details of the selected instructor?  
 ___  
+**Task 6:** Delete Instructors
 
+**Steps:**  
+1. Log in to Admin homepage.  
+2. Select Manage users tab.  
+3. Click the view button corresponding to the instructor.   
+4. Course names and codeword sets pertaining to the instructor appear on the screen.  
+5. Click the Delete button at the bottom of the window.
+6. Click yes in the confirmation 
 
-
-
+**Success Criteria:** 
+1. User can locate and navigate to manage users page  
+2. User is able to view the details of the instructor    
+3. User is able to edit the changes as necessary
   
+**Follow-up Questions:**   
+1. Is the manage users tab easy to locate?   
+2. Is the transition to Instructors page smooth?    
+3. Are the details of the selected instructor legible?    
+___
+**Task 7:** View codeword sets  
 
+**Steps:**  
+1. Log in to Admin homepage.  
+2. Select Manage codeword tab.  
+3. Click the view button corresponding to the codeword set.   
 
+**Success Criteria:** 
+1. User can locate and navigate to manage codeword page
+2. User is able to view the list of codeword sets.
+  
+**Follow-up Questions:**   
+1. Is the manage codeword tab easy to locate?   
+2. Is the navigation to manage codeword page done smoothly?    
+3. Is the list of codeword sets legible?
+___
+
+**Task 8:** Edit/Delete codeword in codeword sets  
+
+**Steps:**  
+1. Log in to Admin homepage.  
+2. Select Manage codeword tab.  
+3. Click the edit button corresponding to the codeword set.
+4. Click on Edit button to change the code word.
+5. Click on Delete button to delete the code word.   
+
+**Success Criteria:** 
+1. User can locate and navigate to manage codeword page
+2. User is able to view the list of codeword sets.
+3. User is able to modify the codeword in codeword set.
+4. User is able to delete the codeword in the codeword set.
+5. Click yes to confirm delete in the dialogue.
+  
+**Follow-up Questions:**   
+1. Is the manage codeword tab easy to locate?   
+2. Is the navigation to manage codeword page done smoothly?    
+3. Is the list of codeword sets legible?
+4. Is the edited code word updated in the list?
+___
