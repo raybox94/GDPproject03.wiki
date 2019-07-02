@@ -92,3 +92,6 @@
 
 ### 30.Admin Dashboard mobile view  
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(358).png)
+
+### 31. Codeword report page
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(365).png)
