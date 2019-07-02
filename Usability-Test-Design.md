@@ -251,6 +251,44 @@ Follow-up Questions:
 2. Is the link visible clearly?      
 ___      
 
+**Task 3:** Add course    
+Steps:   
+1. Click add course link in the home page.     
+2. Enter a valid course name in the field prompted.
+3. Select the duration of the course.
+4. Upload the student Excel file in the field prompted.
+5. Enter the start and end survey dates of the survey. 
+6. Select the code word set you want to assign to the course.     
+7. Click the add button to add a course.     
+
+Success Criteria: 
+1. Instructor successfully adds the course.
+ 
+Follow-up Questions:     
+1. Is the user able to locate add course link?     
+2. Is the link visible clearly? 
+3. Are all the fields clear and visible to the Instructor     
+___      
+
+**Task 4:** Particular course view    
+Steps:    
+1. Click the course link on the home page.     
+2. The instructor can add, delete and remove students 
+3. The instructor can assign a codeword set to the respective course by clicking on the button.
+4. The instructor can add or delete a course by clicking on the respective buttons
+
+Success Criteria: 
+1. The instructor can successfully see the number of students in the course and the number of students who have been acknowledged.
+2. Instructor successfully adds the student.
+3. The instructor can successfully edit the student details besides the student Email Id.
+4. The instructor can add, edit or delete the code words to the respective course
+
+Follow-up Questions:     
+1. Is the user able to locate add student link? 
+2. Is the user able to locate edit and delete the link?    
+2. Is the link assign code word, edit the course and delete course visible clearly? 
+3. Are all the fields clear and visible to the Instructor     
+___   
 
 
 
