@@ -87,11 +87,12 @@
 ### 28.Add code word  view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add_codeword.PNG)
 
-### 29.Student Dashboard mobile view  
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(357).png)
+### 29.Student Dashboard view  
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(366).png)
 
 ### 30.Admin Dashboard mobile view  
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(358).png)
 
 ### 31. Codeword report page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(365).png)
+
