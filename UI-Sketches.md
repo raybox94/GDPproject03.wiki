@@ -60,7 +60,7 @@
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(356).png)
 
 ### 20. Admin View Instructor Page view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(351).png)
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(369).png)
 
 ### 21. Admin View Student Page view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(352).png)
