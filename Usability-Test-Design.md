@@ -146,4 +146,82 @@ ___
 2. Is the navigation to manage codeword page done smoothly?    
 3. Is the list of codeword sets legible?
 4. Is the edited code word updated in the list?
-___
+___    
+
+### Student  
+**Task 1:** Login to Student Homepage    
+**Steps:**   
+1. Enter the username and password in the login page.      
+2. Click the Login button.     
+ 
+**Success Criteria:**     
+After logging in, the Student should view the Student Homepage.     
+
+**Follow-up questions:**    
+1. Is the user able to enter text in the fields provided?     
+2. Are the text fields and buttons of proper size?    
+3. Is the login button visible to the user?     
+___     
+
+**Task 2:** Reset Password    
+Steps:    
+1. Click forgot password link in the login page.     
+2. Enter a valid email in the field prompted.     
+3. Receives a mail with link to reset the password.     
+
+Success Criteria: 
+1. Student successfully resets the password.     
+2. Student receives a message "Password reset successfully.      
+
+Follow-up Questions:     
+1. Is the user able to locate reset password link?     
+2. Is the link visible clearly?      
+___      
+
+**Task 2:** Reveal Codeword    
+Steps:     
+1. Click reveal codeword button in the student dashboard.      
+2. Codeword is revealed.     
+
+Success Criteria:     
+1. Student successfully views the codeword and the button is disabled.      
+
+
+Follow-up Questions:      
+1. Is the user able to locate reveal codeword button?     
+2. Is the reveal button disabled once the user clicks and login to the dashboard for the other time?     
+
+___     
+
+**Task 3:** Copy Codeword      
+Steps:    
+1. Click copy to clipboard button.     
+2. Codeword is copied.    
+
+Success Criteria:     
+1. Student successfully copies the codeword the clipboard and pastes it in the survey.    
+
+Follow-up Questions:     
+1. Is the user able to locate copy the codeword button?    
+2. Is the user able to paste the codeword in the surveys?     
+
+___    
+
+**Task 4:** Navigate to the survey links     
+Steps:     
+1. Click on the survey links.    
+2. User is navigated to the survey link.     
+
+Success Criteria:     
+1. Student successfully navigates to the survey with the appropriate questions.    
+Follow-up Questions:    
+1. Is the user able to locate the link to the surveys?    
+2. Is the link disabled if the surveys are not published by the user?    
+
+
+___       
+
+
+
+
+
