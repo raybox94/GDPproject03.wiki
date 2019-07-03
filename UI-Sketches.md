@@ -91,3 +91,6 @@
 
 ### 31. Codeword report page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(365).png)
+
+### 32. Alert page for hard rule violation while adding course
+![](https://github.com/raybox94/GDPproject03/blob/master/design/hard_rules_model.PNG)
