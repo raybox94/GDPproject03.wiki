@@ -21,76 +21,74 @@
 ### 7. Instructor dashboard  view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(360).png)
 
-### 8. Add course view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(377).png)
-
-### 9. Particular course view  
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(376).png)
-
-### 10. Particular course mobile view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/particular-course-mobile-ui.PNG)
-
-### 11. Edit Course view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(373).png)
-
-### 12. Add Student view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/Ad_student.PNG)
-
-### 13. Instructor Home page mobile view
+### 8. Instructor Home page mobile view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/instructor%20dashboard%20mobile%20view.png)
 
-### 14. Instructor Add course mobile view
+### 9.Instructor Add course view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(377).png)
+
+### 10. Instructor Add course mobile view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add%20course%20mobile%20view.png)
 
-### 15. Add code word set mobile view 
-![](https://github.com/raybox94/GDPproject03/blob/master/design/add%20code%20word%20set%20mobile%20view.png) 
+### 11. Particular course view  
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(376).png)
 
+### 12. Particular course mobile view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/particular-course-mobile-ui.PNG)
 
-### 16. View code word set mobile view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/view%20code%20word%20set%20mobile%20view.png)
+### 13. Edit Course view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(373).png)
 
+### 14. Add Student view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/Ad_student.PNG)
 
-### 17. Admin Home Page view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(349).png)
-
-### 18. Admin Manage User Page view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(380).png)
-
-### 19. Admin Manage Codeword Page view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(356).png)
-
-### 20. Admin View Instructor Page view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(369).png)
-
-### 21. Admin View Student Page view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(352).png)
-
-### 22. Admin View Codeword Page view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(354).png)
-
-### 23. Admin Create Codeword Set Page view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(355).png)
-
-### 24.Instructor Code word sets view
+### 15.Instructor Code word sets view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(374).png)
 
-### 25.Add code word set view
+### 16. Instructor code word set mobile view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/view%20code%20word%20set%20mobile%20view.png)
+
+### 17.Add code word set view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add_codeword_set.PNG)
 
-### 26.View default codeword set view
+### 18. Add code word set mobile view 
+![](https://github.com/raybox94/GDPproject03/blob/master/design/add%20code%20word%20set%20mobile%20view.png) 
+
+### 19. Alert page for hard rule violation while adding codeword set
+![](https://github.com/raybox94/GDPproject03/blob/master/design/hard_rules_model.PNG)
+
+### 20.View default codeword set view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(370).png)
 
-### 27.View Instructor/Admin created codeword set view
+### 21.View Instructor/Admin created codeword set view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(371).png)
 
-### 28.Add code word  view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/add_codeword.PNG)
-
-### 30.Admin Dashboard mobile view  
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(358).png)
-
-### 31. Codeword soft rule violation report page
+### 22. Codeword soft rule violation report page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(365).png)
 
-### 32. Alert page for hard rule violation while adding codeword set
-![](https://github.com/raybox94/GDPproject03/blob/master/design/hard_rules_model.PNG)
+### 23. Admin Home Page view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(349).png)
+
+### 24.Admin Dashboard mobile view  
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(358).png)
+
+### 25. Admin Manage User Page view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(380).png)
+
+### 26. Admin Manage Codeword Page view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(356).png)
+
+### 27. Admin View Instructor Page view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(369).png)
+
+### 28. Admin View Student Page view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(352).png)
+
+### 29. Admin View Codeword Page view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(354).png)
+
+### 30. Admin Create Codeword Set Page view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(355).png)
+
+### 31.Add code word  view
+![](https://github.com/raybox94/GDPproject03/blob/master/design/add_codeword.PNG)
