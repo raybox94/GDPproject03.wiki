@@ -32,10 +32,9 @@ Functional requirements define the functions of the system or its components whe
 |4.6     |The system SHALL allow the student to request for instructor privileges |5 | | 
 |**5.**      |**Admin functional requirements**| | |  
 |5.1     |The system SHALL allow admin to add/update/delete the users(instructors and students)|6,7,8,17,18  | |  
-|5.2     |System SHALL allow admin to give instructor privileges to other users |19 | |  
-|5.3     |The system SHALL allow admin to give admin access to other users| | |  
-|5.4     |The system SHALL allow admin to add/delete/update default codeword set|11,12,13 | |  
-|5.5     |The system SHALL allow admin to view instructor codeword sets|11,12,13 | |  
+|5.2     |System SHALL allow admin to give instructor privileges to other users |19 | |   
+|5.3     |The system SHALL allow admin to add/delete/update default codeword set|11,12,13 | |  
+|5.4     |The system SHALL allow admin to view instructor codeword sets|11,12,13 | |  
 |**6.**|**Instructor functional requirement**|  |  |
 |6.1     |The system SHALL allow the instructor to create a course|  6|  |
 |6.2     |The system SHALL default the course duration to 4 months from the current date| 8 |  |
