@@ -72,7 +72,7 @@
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(355).png)
 
 ### 24.Instructor Code word sets view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/code_word_set_view.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(374).png)
 
 ### 25.Add code word set view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/add_codeword_set.PNG)
