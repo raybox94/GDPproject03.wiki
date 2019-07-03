@@ -31,7 +31,7 @@
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/particular-course-mobile-ui.PNG)
 
 ### 11. Edit Course view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/edit_course.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(373).png)
 
 ### 12. Add Student view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/Ad_student.PNG)
