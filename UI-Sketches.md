@@ -80,7 +80,7 @@
 ### 26.View default codeword set view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(370).png)
 
-### 27.View Instructor created codeword set view
+### 27.View Instructor/Admin created codeword set view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(371).png)
 
 ### 28.Add code word  view
@@ -89,8 +89,8 @@
 ### 30.Admin Dashboard mobile view  
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(358).png)
 
-### 31. Codeword report page
+### 31. Codeword soft rule violation report page
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(365).png)
 
-### 32. Alert page for hard rule violation while adding course
+### 32. Alert page for hard rule violation while adding codeword set
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/hard_rules_model.PNG)
