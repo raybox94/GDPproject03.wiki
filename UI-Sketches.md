@@ -25,7 +25,7 @@
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/Instructor_Add_course.PNG)
 
 ### 9. Particular course view  
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(361).png)
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(376).png)
 
 ### 10. Particular course mobile view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/particular-course-mobile-ui.PNG)
