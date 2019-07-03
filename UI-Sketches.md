@@ -54,7 +54,7 @@
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(349).png)
 
 ### 18. Admin Manage User Page view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(350).png)
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(380).png)
 
 ### 19. Admin Manage Codeword Page view
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(356).png)
