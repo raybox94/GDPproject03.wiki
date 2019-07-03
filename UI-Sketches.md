@@ -22,7 +22,7 @@
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(360).png)
 
 ### 8. Add course view
-![](https://github.com/raybox94/GDPproject03/blob/master/design/Instructor_Add_course.PNG)
+![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(377).png)
 
 ### 9. Particular course view  
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/capture(376).png)
