@@ -20,7 +20,7 @@ Dr. Charles Hoot
 
 ## Suggestions by client in UI sketches
 1. Default view student.   
-2. Stick add course button.  
+2. On Instructor Dashboard move add course button to top left corner.  
 3. Separate total number of students statement can be avoided.  
 4. Remove name for adding student in instructor.  
 5. For uploading student list, text plain file can also be used.  
