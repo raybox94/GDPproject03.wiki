@@ -11,5 +11,5 @@
 | Request instructor permission | 5 days   | 9/19/2019 8:00 | 9/25/2019 17:00 | 3            | Rayaan Ahmed, Rahul Reddy Dayam                  |
 | Testing                       | 25 days  | 9/5/2019 8:00  | 10/9/2019 17:00 | 2            | Abhinay Reddy Kaitha                             |
 
-### Gantt Chart
+### [Gantt Chart](https://github.com/raybox94/GDPproject03/blob/master/design/gantt_chart.png)
 ![](https://github.com/raybox94/GDPproject03/blob/master/design/gantt_chart.png)
