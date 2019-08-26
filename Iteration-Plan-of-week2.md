@@ -13,3 +13,4 @@ In this iteration we are planning to complete the following tasks:
 |4       |Ankit        |Create a controller for login the user| Check if getting user token if the user is present and error message when the user is not present |
 |5       | Abhinay|Create the route for login and signup page| Check if the router is working and correct page is loaded| 
 |6       | Rahul |Create the login and signup page.| Check if there are all the form inputs and component present for login and signup|
+|7       |Rayaan, Ankit, Rahul, Abhinay, Anurag|Meet with client to get acceptance signature|Add meeting minutes|
