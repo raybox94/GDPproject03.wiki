@@ -28,6 +28,6 @@
 - [Iteration Plan of week3](https://github.com/raybox94/GDPproject03/wiki/Iteration-Plan-of-week-3)
 
 ### Documentation
-- [Installation Instructions](https://github.com/raybox94/GDPproject03/wiki/Installation-Instructions)
-- [Configuration Instructions](https://github.com/raybox94/GDPproject03/wiki/Configurations-Instructions)
-- [Seed Data Loading](https://github.com/raybox94/GDPproject03/wiki/Seed Data Loading)
+- [Installation Instructions](https://github.com/raybox94/GDPproject03/wiki/Installation-Instructions)  
+- [Configuration Instructions](https://github.com/raybox94/GDPproject03/wiki/Configurations-Instructions)  
+- [Seed Data Loading Instructions](https://github.com/raybox94/GDPproject03/wiki/SeedDataLoading-Instructions)
