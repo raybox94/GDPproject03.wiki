@@ -81,3 +81,7 @@ The following are the tools and services to be used in the application.
 
 #### frontend folder:
 * ./src/components --> contains all reactJS components.
+
+### Seed Data Loading
+* Go to backend folder in backend folder open util folder util folder contains a file "seeder.js" which is responsible for loading all the seed data.
+* "seeder.js" load the seed data by taking required json files from data folder and load data in the application. 
