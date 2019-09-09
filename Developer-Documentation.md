@@ -33,6 +33,14 @@ The following are the tools and services to be used in the application.
 
 ****
 
+**Database configurations**
+
+* Create a free account on https://www.mongodb.com/
+* Select the desired cloud provider and create a cluster
+* Create a database and get the connection URL
+* Edit the URL to replace <admin> with your password
+* Paste the edited connection string  inside mongoose.connect() to the file 'DBconnection/connect-mongodb.js'
+
 **Directions to set up a development environment**
 
 **Steps to Clone:**
