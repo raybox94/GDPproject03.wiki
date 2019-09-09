@@ -4,6 +4,8 @@
 
 ***
 
+### First dashboard our team would like to try to accomplish/have worked is "Instructor Dashboard".
+
 **Prerequisites:**  
 
 The following tools are prerequisites to run the application. These tools must be downloaded and installed.  
@@ -20,16 +22,16 @@ The following tools are prerequisites to run the application. These tools must b
 
 The following are the tools and services to be used in the application.
 
-- NodeJs
-- MongoDB
-- Material UI Framework
-- ReactJS
+- NodeJs ---> Server-side javascript.
+- MongoDB ---> Is a NoSQL Database program.
+- Material UI Framework ---> React components for faster and easier web development.
+- ReactJS ---> React is a JavaScript library for building user interfaces.
 - Git
 - Tortoise Git
 - HTML
 - CSS
 - JavaScript
-- Node Mailer
+- Node Mailer ---> Module for NodeJS to send emails.
 
 ****
 
@@ -46,18 +48,18 @@ The following are the tools and services to be used in the application.
 **Steps to Clone:**
 
 *  Clone the project using git clone and the enter the repository link https://github.com/raybox94/GDPproject03
-*  Right click on the cloned project and Select Open with Code option. Entire project will be opened in visual studio.
+*  Right-click on the cloned project and Select Open with Code option. The entire project will be opened in visual studio.
 *  Developers can make any changes to the existing code.
 
 **Steps to run the application:**
 
-*  Go to the project folder, Right click and open with command prompt as an Administrator.
+*  Go to the project folder, Right-click and open with command prompt as an Administrator.
 *  Go to backend folder, Enter the below command to install all the dependencies used in the application.
 
 ~~~
    npm install
 ~~~
-*  Enter the below command to connect to database.
+*  Enter the below command to connect to the database.
 
 ~~~
    node start or node ./bin/www
@@ -74,7 +76,7 @@ The following are the tools and services to be used in the application.
    node start or react-scripts start
 ~~~
 
-*  After the above steps the browser automatically opens the application. 
+*  After the above steps, the browser automatically opens the application. 
 *  If application does not open automatically then open browser and enter [localhost:3001](http://localhost:3001) in the address bar.
 
 ****
@@ -92,5 +94,5 @@ The following are the tools and services to be used in the application.
 
 ### Seed Data Loading
 * Go to backend folder in backend folder open util folder util folder contains a file "seeder.js" which is responsible for loading all the seed data. 
-* "seeder.js" load the seed data by taking required json files from data folder and load data in the application.
+* "seeder.js" load the seed data by taking required JSON files from data folder and load data in the application.
 * To seed the data uncomment the line "require('./utils/seeder.js')(app)" in the codeword.js and start the database again by using command "npm start or node ./bin/www "
