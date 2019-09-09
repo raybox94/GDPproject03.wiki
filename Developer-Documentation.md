@@ -52,7 +52,7 @@ The following are the tools and services to be used in the application.
 *  Enter the below command to connect to database.
 
 ~~~
-   node start
+   node start or node ./bin/www
 ~~~
 
 *  Go to frontend folder, Enter the below command to install all the dependencies used in the application.
@@ -63,7 +63,7 @@ The following are the tools and services to be used in the application.
 *  Enter the below command to run the application.
 
 ~~~
-   node start
+   node start or react-scripts start
 ~~~
 
 *  After the above steps the browser automatically opens the application. 
@@ -83,5 +83,6 @@ The following are the tools and services to be used in the application.
 * ./src/components --> contains all reactJS components.
 
 ### Seed Data Loading
-* Go to backend folder in backend folder open util folder util folder contains a file "seeder.js" which is responsible for loading all the seed data.
-* "seeder.js" load the seed data by taking required json files from data folder and load data in the application. 
+* Go to backend folder in backend folder open util folder util folder contains a file "seeder.js" which is responsible for loading all the seed data. 
+* "seeder.js" load the seed data by taking required json files from data folder and load data in the application.
+* To seed the data uncomment the line "require('./utils/seeder.js')(app)" in the codeword.js and start the database again by using command "npm start or node ./bin/www "
