@@ -33,8 +33,26 @@ Dr. Charles Hoot
 
 6. If we upload a different file with a wrong format, give a warning or error that incorrect file. Put the count of students close the upload set button.
 
-7. Define a hard rule for the max length of a code word (like 10 or 15).
+7. Define a hard rule for the max length of a codeword (like 10 or 15).
 
+### In Mobile view:
+1. Suggested refining card view.
+
+2. No need to present the whole link for surveys. Use appropriate names instead of whole links.
+
+3. Use smaller font in course title.
+
+4. If codewords are stored in lower case present them in lower case. If they are stored in upper case, present them in uppercase.
+
+5. Tell how the application of soft rules with similar words works.
+
+6. Check the functioning of the application in different scenarios like
+  6.1 Multiple Instructors try to create a course at the same time.
+  6.2 Multiple Students reveal code words at the same time.
+
+
+### Additional Notes:
+1. Client is satisfied with what was presented to him and suggested continuing at the same pace.
 
 
 
