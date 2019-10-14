@@ -22,6 +22,7 @@
 - [Client Meeting: September 4](https://github.com/raybox94/GDPproject03/wiki/Client-Meeting:-September-4)
 - [Client Meeting: September 5](https://github.com/raybox94/GDPproject03/wiki/Client-Meeting:-September-5)
 - [Client Meeting: September 13](https://github.com/raybox94/GDPproject03/wiki/Client-Meeting:-September-13)
+- [Client Meeting: October 10](https://github.com/raybox94/GDPproject03/wiki/Client-Meeting:-October-10)
 
 ### Development
 - [Developer Documentation](https://github.com/raybox94/GDPproject03/wiki/Developer-Documentation)
