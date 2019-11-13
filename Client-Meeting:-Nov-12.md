@@ -35,6 +35,22 @@ The Client browsed the application and gave sign off to those functional require
 12. Put error messages close to where they were triggered. 
 13. If can't do that put it at the top part of the screen, upper left best, followed by upper right.
 
+## Acceptance criteria images  
+1. Page 1 of 5  
+![](https://github.com/raybox94/GDPproject03/blob/master/design/Client%20Acceptance%201.jpeg)
+
+2. Page 2 of 5
+![](https://github.com/raybox94/GDPproject03/blob/master/design/Client%20Acceptance%20%202.jpeg)
+
+3. Page 3 of 5
+![](https://github.com/raybox94/GDPproject03/blob/master/design/Client%20Acceptance%20%203.jpeg)
+
+4. Page 4 of 5
+![](https://github.com/raybox94/GDPproject03/blob/master/design/Client%20Acceptance%20%204.jpeg)
+
+5. Page 5 of 5
+![](https://github.com/raybox94/GDPproject03/blob/master/design/Client%20Acceptance%20%205.jpeg) 
+
 
 
 
