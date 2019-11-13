@@ -1,4 +1,4 @@
-Date: 10/17/2019  
+Date: 11/12/2019  
 Start time: 2:00 PM  
 End time: 3:20 PM
 
