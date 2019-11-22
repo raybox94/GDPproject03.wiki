@@ -15,7 +15,7 @@ Dr Charles Hoot
 2. Rahul Reddy Dayam
 
 ## Client Review
-The Client browsed the application and gave sign off to those functional requirements that have been observed to work properly.
+The Client browsed the application and gave some of the suggestions to improve the application design and its working.
 
 ## Client Feedback 
 1. Don't reset the number of rows each time when we refresh the page in the admin dashboard
